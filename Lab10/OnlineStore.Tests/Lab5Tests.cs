@@ -35,7 +35,7 @@ public class Lab4Tests
         var service = CreateService();
         var products = service.GetProducts();
 
-        Assert.Equal(3, products.Count);
+        Assert.Equal(999, products.Count);  // INTENTIONALLY BROKEN for failure test
         Assert.Contains(products, p => p.Name == "Laptop");
         _output.WriteLine($"Прочитано товаров из БД: {products.Count}");
     }
