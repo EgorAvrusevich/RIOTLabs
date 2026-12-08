@@ -16,6 +16,8 @@ pipeline {
         CONTAINER_NAME = 'server'
         // Тестовый клиентский проект (опционально, используется для проверки)
         CLIENT_PROJECT = 'OnlineStore.Client/OnlineStore.Client.csproj'
+        // Путь к kubeconfig для подключения к локальному Kubernetes кластеру
+        KUBECONFIG = 'C:\\Users\\J\\.kube\\config'
     }
 
     stages {
@@ -95,9 +97,9 @@ pipeline {
                 dir('Lab10') {
                     echo 'Этап Deploy: обновление образа в Kubernetes Deployment'
                     // Убедимся, что образ доступен локальному кластеру (Docker Desktop / Minikube)
-                    bat 'kubectl set image deployment/%DEPLOYMENT_NAME% %CONTAINER_NAME%=%IMAGE_NAME%:%BUILD_NUMBER%'
+                    bat 'kubectl --kubeconfig %KUBECONFIG% set image deployment/%DEPLOYMENT_NAME% %CONTAINER_NAME%=%IMAGE_NAME%:%BUILD_NUMBER%'
                     // Дожидаемся завершения обновления Deployment
-                    bat 'kubectl rollout status deployment/%DEPLOYMENT_NAME%'
+                    bat 'kubectl --kubeconfig %KUBECONFIG% rollout status deployment/%DEPLOYMENT_NAME%'
                     echo "Развертывание образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER} завершено"
                 }
             }
