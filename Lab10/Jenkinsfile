@@ -32,12 +32,15 @@ pipeline {
         }
 
         // =====================================================================
+        // =====================================================================
         // Этап 2: Restore — восстановление зависимостей .NET
         // =====================================================================
         stage('Restore') {
             steps {
-                echo 'Этап Restore: восстановление зависимостей .NET SDK'
-                bat 'dotnet restore %SOLUTION%'
+                dir('Lab10') {
+                    echo 'Этап Restore: восстановление зависимостей .NET SDK'
+                    bat 'dotnet restore %SOLUTION%'
+                }
             }
         }
 
@@ -46,8 +49,10 @@ pipeline {
         // =====================================================================
         stage('Build') {
             steps {
-                echo 'Этап Build: сборка решения в конфигурации Release'
-                bat 'dotnet build %SOLUTION% --configuration Release --no-restore'
+                dir('Lab10') {
+                    echo 'Этап Build: сборка решения в конфигурации Release'
+                    bat 'dotnet build %SOLUTION% --configuration Release --no-restore'
+                }
             }
         }
 
@@ -56,13 +61,15 @@ pipeline {
         // =====================================================================
         stage('Test') {
             steps {
-                echo 'Этап Test: запуск автоматических тестов (Release)'
-                bat 'dotnet test %TEST_PROJECT% --configuration Release --logger "trx"'
+                dir('Lab10') {
+                    echo 'Этап Test: запуск автоматических тестов (Release)'
+                    bat 'dotnet test %TEST_PROJECT% --configuration Release --logger "trx"'
+                }
             }
             post {
                 // Сохраняем TRX-отчёт как артефакт сборки, если он появился
                 always {
-                    archiveArtifacts artifacts: '**/TestResults/*.trx', allowEmptyArchive: true
+                    archiveArtifacts artifacts: 'Lab10/**/TestResults/*.trx', allowEmptyArchive: true
                 }
             }
         }
@@ -72,9 +79,11 @@ pipeline {
         // =====================================================================
         stage('Package') {
             steps {
-                echo "Этап Package: сборка Docker-образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
-                bat 'docker build -t %IMAGE_NAME%:%BUILD_NUMBER% -f OnlineStore.Server/Dockerfile .'
-                echo "Создан образ: ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
+                dir('Lab10') {
+                    echo "Этап Package: сборка Docker-образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
+                    bat 'docker build -t %IMAGE_NAME%:%BUILD_NUMBER% -f OnlineStore.Server/Dockerfile .'
+                    echo "Создан образ: ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
+                }
             }
         }
 
@@ -83,12 +92,14 @@ pipeline {
         // =====================================================================
         stage('Deploy') {
             steps {
-                echo 'Этап Deploy: обновление образа в Kubernetes Deployment'
-                // Убедимся, что образ доступен локальному кластеру (Docker Desktop / Minikube)
-                bat 'kubectl set image deployment/%DEPLOYMENT_NAME% %CONTAINER_NAME%=%IMAGE_NAME%:%BUILD_NUMBER%'
-                // Дожидаемся завершения обновления Deployment
-                bat 'kubectl rollout status deployment/%DEPLOYMENT_NAME%'
-                echo "Развертывание образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER} завершено"
+                dir('Lab10') {
+                    echo 'Этап Deploy: обновление образа в Kubernetes Deployment'
+                    // Убедимся, что образ доступен локальному кластеру (Docker Desktop / Minikube)
+                    bat 'kubectl set image deployment/%DEPLOYMENT_NAME% %CONTAINER_NAME%=%IMAGE_NAME%:%BUILD_NUMBER%'
+                    // Дожидаемся завершения обновления Deployment
+                    bat 'kubectl rollout status deployment/%DEPLOYMENT_NAME%'
+                    echo "Развертывание образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER} завершено"
+                }
             }
         }
     }
