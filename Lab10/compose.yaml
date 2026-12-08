@@ -1,0 +1,55 @@
+# compose.yaml — Docker Compose для OnlineStore (ЛР №8)
+# Сервис заказов интернет-магазина (Вариант 1).
+#
+# Запуск:
+#   docker compose up --build
+# Остановка:
+#   docker compose down
+#
+# Сервер: TCP на порту 5000, SQLite Primary+Replica с томами для сохранности данных.
+# Клиент: подключается к серверу по имени сервиса onlinestore-server (внутри сети Docker).
+
+services:
+  # --- Сервер приложения (OnlineStore.Server) ---
+  onlinestore-server:
+    build:
+      context: .
+      dockerfile: OnlineStore.Server/Dockerfile
+    container_name: onlinestore-server
+    ports:
+      - "5000:5000"
+    environment:
+      - ONLINESTORE_PORT=5000
+      - ONLINESTORE_DB_PATH=/data/primary.db
+      - ONLINESTORE_REPLICA_DB_PATH=/data/replica.db
+    volumes:
+      - onlinestore-data:/data
+    networks:
+      - onlinestore-network
+    restart: unless-stopped
+
+  # --- Клиент приложения (OnlineStore.Client) ---
+  onlinestore-client:
+    build:
+      context: .
+      dockerfile: OnlineStore.Client/Dockerfile
+    container_name: onlinestore-client
+    environment:
+      - ONLINESTORE_HOST=onlinestore-server
+      - ONLINESTORE_PORT=5000
+    stdin_open: true
+    tty: true
+    networks:
+      - onlinestore-network
+    depends_on:
+      onlinestore-server:
+        condition: service_started
+
+# --- Тома для сохранности данных БД при пересоздании контейнеров ---
+volumes:
+  onlinestore-data:
+
+# --- Пользовательская сеть Docker для взаимодействия контейнеров ---
+networks:
+  onlinestore-network:
+    driver: bridge

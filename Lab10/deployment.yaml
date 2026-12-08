@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: riot-server
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: riot-server
+  template:
+    metadata:
+      labels:
+        app: riot-server
+    spec:
+      containers:
+      - name: server
+        image: onlinestore-server:1.0
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 5000
+        env:
+        - name: ONLINESTORE_PORT
+          value: "5000"
+        - name: ONLINESTORE_DB_PATH
+          value: "/data/primary.db"
+        - name: ONLINESTORE_REPLICA_DB_PATH
+          value: "/data/replica.db"
+        - name: APP_MODE
+          valueFrom:
+            configMapKeyRef:
+              name: riot-config
+              key: APP_MODE

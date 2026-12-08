@@ -1,0 +1,1294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="b22f023d-8a86-431f-a53a-f7dc36b8ae03" name="J@SEVICH 2026-12-05 01:56:34" runUser="SEVICH\J" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-05T01:56:34.1890939+03:00" queuing="2026-12-05T01:56:34.1890946+03:00" start="2026-12-05T01:56:24.2062999+03:00" finish="2026-12-05T01:56:52.6076905+03:00" />
+  <TestSettings name="default" id="b05de909-d2e3-4434-bd3c-1ca0017cff7d">
+    <Deployment runDeploymentRoot="J_SEVICH_2026-12-05_01_56_34" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="478d8ed3-467f-453c-99db-e0eb7294da51" testId="9667bc5f-1b51-8338-3293-dc82cfb3aa6c" testName="OnlineStore.Tests.Lab5ReplicationTests.Test8_Synchronization_RemovesDivergence" computerName="SEVICH" duration="00:00:00.4392104" startTime="2026-12-05T01:56:47.5836662+03:00" endTime="2026-12-05T01:56:47.5836667+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="478d8ed3-467f-453c-99db-e0eb7294da51">
+      <Output>
+        <StdOut>Расхождение: Primary=10, Replica=7&#xD;
+После синхронизации:&#xD;
+  Laptop: Primary=7, Replica=7&#xD;
+  Mouse: Primary=45, Replica=45&#xD;
+  Keyboard: Primary=30, Replica=30&#xD;
+  Заказов: Primary=0, Replica=0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="544b6bb6-e7a9-4db6-b5b5-964cd365e66c" testId="12d67c47-58bc-5f7f-0b28-93191a842cf6" testName="OnlineStore.Tests.Lab7ClusterTests.Test5_ElectLeader_HighestAvailableIdWins" computerName="SEVICH" duration="00:00:00.0006794" startTime="2026-12-05T01:56:34.3052294+03:00" endTime="2026-12-05T01:56:34.3052301+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="544b6bb6-e7a9-4db6-b5b5-964cd365e66c">
+      <Output>
+        <StdOut>Лидер: Node 5 (доступный узел с наибольшим ID)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="afb33b95-d855-44a4-824e-ddb4be7c2b9d" testId="ca47ab58-43ce-5161-01e6-661e6a9da7d9" testName="OnlineStore.Tests.Lab5ReplicationTests.Test4_PrimaryFailure_Detected" computerName="SEVICH" duration="00:00:00.1747956" startTime="2026-12-05T01:56:47.1441429+03:00" endTime="2026-12-05T01:56:47.1441433+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afb33b95-d855-44a4-824e-ddb4be7c2b9d">
+      <Output>
+        <StdOut>Primary → UNAVAILABLE, Replica → AVAILABLE (отказ обнаружен)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b6675416-6eba-4496-9489-2996e6f93ad5" testId="eff15e30-088e-67be-e541-01a35c6d2dea" testName="OnlineStore.Tests.Lab4Tests.Test10_PayOrder_CreatesPaymentAndChangesStatus" computerName="SEVICH" duration="00:00:00.4044381" startTime="2026-12-05T01:56:48.3500756+03:00" endTime="2026-12-05T01:56:48.3500760+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b6675416-6eba-4496-9489-2996e6f93ad5" />
+    <UnitTestResult executionId="98dc70e3-942f-4aff-b21a-4b40dcece250" testId="c10d72f9-b73e-cc63-b8d6-1efd747fdc23" testName="OnlineStore.Tests.Lab7ClusterTests.Test17_ConsensusWithoutMajority_NotAchieved" computerName="SEVICH" duration="00:00:00.0007661" startTime="2026-12-05T01:56:34.2926643+03:00" endTime="2026-12-05T01:56:34.2926648+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="98dc70e3-942f-4aff-b21a-4b40dcece250">
+      <Output>
+        <StdOut>При 2/5 доступных узлов консенсус невозможен (Majority=3): Консенсус не достигнут: 2 &lt; 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1fe6a9ff-d0f7-4ef5-bea5-7ffc4e931af3" testId="67cc39ca-085b-3a8e-2fa1-c748f57afed1" testName="OnlineStore.Tests.DockerTests.Test6_DataPersistsAfterReset_RecreatedToSameInitialState" computerName="SEVICH" duration="00:00:00.2747404" startTime="2026-12-05T01:56:43.3228631+03:00" endTime="2026-12-05T01:56:43.3228636+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1fe6a9ff-d0f7-4ef5-bea5-7ffc4e931af3">
+      <Output>
+        <StdOut>Данные после сброса: товаров=3, Laptop=10</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a7386b98-80bd-4a6b-a0c5-c3a8c330b151" testId="df1949f6-a662-be73-67f3-2769dd17ba19" testName="OnlineStore.Tests.Lab4Tests.Test4_ConcurrentReserve_StockNeverNegative" computerName="SEVICH" duration="00:00:01.0317103" startTime="2026-12-05T01:56:51.0341087+03:00" endTime="2026-12-05T01:56:51.0341097+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a7386b98-80bd-4a6b-a0c5-c3a8c330b151">
+      <Output>
+        <StdOut>Остаток до: 10, после: 1, успешных: 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="92c11537-03d0-46dd-bf75-30662cec002c" testId="d47083cd-65b4-62c3-ea15-8fb4590343af" testName="OnlineStore.Tests.Lab5ReplicationTests.Test2_Replication_AfterUpdate_CopiesMatch" computerName="SEVICH" duration="00:00:00.3056445" startTime="2026-12-05T01:56:45.2985610+03:00" endTime="2026-12-05T01:56:45.2985615+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92c11537-03d0-46dd-bf75-30662cec002c">
+      <Output>
+        <StdOut>После ReserveProduct(1, 3):&#xD;
+  Laptop: Primary=7, Replica=7&#xD;
+  Mouse: Primary=50, Replica=50&#xD;
+  Keyboard: Primary=30, Replica=30&#xD;
+  Заказов: Primary=0, Replica=0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="90cd4b43-0024-4cce-9a0e-6640fc580b9b" testId="e806ba97-025a-371c-d3a3-4d2ede4e6d6b" testName="OnlineStore.Tests.Lab5ReplicationTests.Test12_Synchronize_FailsIfNodeUnavailable" computerName="SEVICH" duration="00:00:00.1421416" startTime="2026-12-05T01:56:46.1468536+03:00" endTime="2026-12-05T01:56:46.1468538+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="90cd4b43-0024-4cce-9a0e-6640fc580b9b">
+      <Output>
+        <StdOut>Синхронизация корректно отклонена: Primary недоступен</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fd19d5be-c421-4342-bdff-4ed433b13e86" testId="29d42eef-d8fc-73a7-043a-8111134cb043" testName="OnlineStore.Tests.DockerTests.Test2_CreateOrder_CreatesOrderAndUpdatesStock" computerName="SEVICH" duration="00:00:00.2551595" startTime="2026-12-05T01:56:43.6804900+03:00" endTime="2026-12-05T01:56:43.6804902+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd19d5be-c421-4342-bdff-4ed433b13e86">
+      <Output>
+        <StdOut>Создан заказ #1, остаток Laptop: 8</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="39bd05fc-ce59-4d5c-ae05-eef2662a1c51" testId="2c5035ba-b7d7-ac50-af29-3b880d3f2c6a" testName="OnlineStore.Tests.Lab5ReplicationTests.Test9_FullCycle_FinalStateConsistent" computerName="SEVICH" duration="00:00:01.2679290" startTime="2026-12-05T01:56:44.9925454+03:00" endTime="2026-12-05T01:56:44.9925457+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39bd05fc-ce59-4d5c-ae05-eef2662a1c51">
+      <Output>
+        <StdOut>Полный цикл, финальное состояние:&#xD;
+  Laptop: Primary=4, Replica=4&#xD;
+  Mouse: Primary=50, Replica=50&#xD;
+  Keyboard: Primary=30, Replica=30&#xD;
+  Заказов: Primary=0, Replica=0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="382d8a06-c9aa-486c-8744-56d07abe6f65" testId="d6b7e5a3-1699-22fd-ccfd-dddeea31f22c" testName="OnlineStore.Tests.Lab7ClusterTests.Test19_NodeFailureHandling" computerName="SEVICH" duration="00:00:00.0024627" startTime="2026-12-05T01:56:34.2996318+03:00" endTime="2026-12-05T01:56:34.2996321+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="382d8a06-c9aa-486c-8744-56d07abe6f65">
+      <Output>
+        <StdOut>Отказ нелидера Node 4 обработан корректно, лидер Node 5 сохранил роль</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="eac629fd-1eb0-41cc-92d8-577fe01087ad" testId="6a1d544b-9468-aa5e-9228-7b0f170207b8" testName="OnlineStore.Tests.Lab7ClusterTests.Test6_ElectLeader_OnlyOneLeader" computerName="SEVICH" duration="00:00:00.0006909" startTime="2026-12-05T01:56:34.2911937+03:00" endTime="2026-12-05T01:56:34.2911941+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eac629fd-1eb0-41cc-92d8-577fe01087ad">
+      <Output>
+        <StdOut>Одновременно существует ровно один Leader</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="72ba6b0d-b188-43b9-9023-50328705e2d0" testId="8d2d5d64-3910-935d-6651-4cc90c1ff0b4" testName="OnlineStore.Tests.Lab7ClusterTests.Test16_NegativeVoting_ConsensusNotAchieved" computerName="SEVICH" duration="00:00:00.0009605" startTime="2026-12-05T01:56:34.2998798+03:00" endTime="2026-12-05T01:56:34.2998800+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="72ba6b0d-b188-43b9-9023-50328705e2d0">
+      <Output>
+        <StdOut>Недостаточно голосов: YES=2 &lt; Majority=3 → Консенсус не достигнут: 2 &lt; 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c9954d63-652d-4f8f-8922-4d8c68922c04" testId="7588fdfc-9f2b-6fa2-1c97-00bcb5a728ce" testName="OnlineStore.Tests.Lab4Tests.Test11_CreateOrder_MissingProduct_Throws_AndNoChanges" computerName="SEVICH" duration="00:00:00.1666138" startTime="2026-12-05T01:56:51.5509230+03:00" endTime="2026-12-05T01:56:51.5509233+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c9954d63-652d-4f8f-8922-4d8c68922c04" />
+    <UnitTestResult executionId="23f8d2e2-7963-49ce-96c5-a26a61ff8cf8" testId="db39c445-47dc-f170-bb14-dd8cbe2afded" testName="OnlineStore.Tests.Lab4Tests.Test13_CancelMissingOrder_Throws" computerName="SEVICH" duration="00:00:00.1047429" startTime="2026-12-05T01:56:51.3841165+03:00" endTime="2026-12-05T01:56:51.3841166+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23f8d2e2-7963-49ce-96c5-a26a61ff8cf8" />
+    <UnitTestResult executionId="7f80b922-a3d5-4af8-94ca-d66f9681da4b" testId="7a0fe895-0104-27cf-b11b-b07d6ba3a62a" testName="OnlineStore.Tests.Lab4Tests.Test9_CancelOrder_RestoresStock" computerName="SEVICH" duration="00:00:00.3603086" startTime="2026-12-05T01:56:47.9453432+03:00" endTime="2026-12-05T01:56:47.9453435+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f80b922-a3d5-4af8-94ca-d66f9681da4b" />
+    <UnitTestResult executionId="36accc4c-a047-4def-91fc-ea987b7fdbc7" testId="d99475ee-d2a8-88f1-ed63-fa615e76c20e" testName="OnlineStore.Tests.Lab4Tests.Test14_PayCancelledOrder_Throws" computerName="SEVICH" duration="00:00:00.1660741" startTime="2026-12-05T01:56:49.2699358+03:00" endTime="2026-12-05T01:56:49.2699361+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="36accc4c-a047-4def-91fc-ea987b7fdbc7" />
+    <UnitTestResult executionId="7090f734-ba9b-4eb5-87a3-ba4ff3bad56c" testId="71ebb98a-a18b-06d6-77b4-930d1e6cdc4c" testName="OnlineStore.Tests.Lab4Tests.Test5_CreateOrder_WithTransaction_Commit_SavesBothOperations" computerName="SEVICH" duration="00:00:00.2311595" startTime="2026-12-05T01:56:49.5014398+03:00" endTime="2026-12-05T01:56:49.5014401+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7090f734-ba9b-4eb5-87a3-ba4ff3bad56c">
+      <Output>
+        <StdOut>Состояние БД:&#xD;
+  Товар 1 'Laptop': остаток 7&#xD;
+  Товар 2 'Mouse': остаток 50&#xD;
+  Товар 3 'Keyboard': остаток 30&#xD;
+  Заказов: 1&#xD;
+    Заказ #1: статус Created, позиций 1</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="45610a03-f3b0-47dd-bc59-b65842189be1" testId="5869cca4-b44b-c5ff-6b5b-cf1f080ba078" testName="OnlineStore.Tests.Lab5ReplicationTests.Test3_SequentialUpdates_CopiesStayConsistent" computerName="SEVICH" duration="00:00:00.4698261" startTime="2026-12-05T01:56:46.7777534+03:00" endTime="2026-12-05T01:56:46.7777536+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="45610a03-f3b0-47dd-bc59-b65842189be1">
+      <Output>
+        <StdOut>После трех последовательных изменений:&#xD;
+  Laptop: Primary=10, Replica=10&#xD;
+  Mouse: Primary=43, Replica=43&#xD;
+  Keyboard: Primary=30, Replica=30&#xD;
+  Заказов: Primary=0, Replica=0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="19c8276a-9ffa-435c-b560-58b5d4e26f47" testId="674654e4-3855-ad52-a188-6848ff86e7cd" testName="OnlineStore.Tests.DockerTests.Test8_ReplicaDbPathEnvVar_MechanismIsConfigured" computerName="SEVICH" duration="00:00:00.0006181" startTime="2026-12-05T01:56:43.6936607+03:00" endTime="2026-12-05T01:56:43.6936609+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19c8276a-9ffa-435c-b560-58b5d4e26f47">
+      <Output>
+        <StdOut>ReplicaDbPath (по умолчанию): C:\Users\J\AppData\Local\OnlineStore\replica.db&#xD;
+ONLINESTORE_REPLICA_DB_PATH поддерживается как переменная окружения (проверено при запуске сервера в Docker-контейнере).</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a2d7b42c-a035-4d4e-bf6e-2e5a8ddc9542" testId="bf45ae81-77c1-0696-0de3-9faf018862ec" testName="OnlineStore.Tests.Lab4Tests.Test1_ReadProducts_FromDatabase" computerName="SEVICH" duration="00:00:00.1442994" startTime="2026-12-05T01:56:49.6458619+03:00" endTime="2026-12-05T01:56:49.6458622+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a2d7b42c-a035-4d4e-bf6e-2e5a8ddc9542">
+      <Output>
+        <StdOut>Прочитано товаров из БД: 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1c5ed41f-d319-4609-b0e3-c433c3853a54" testId="5cee075a-b9b0-c162-4ecf-333b8803e286" testName="OnlineStore.Tests.Lab4Tests.Test2_CreateOrder_WithoutTransaction_ChangesStockInDatabase" computerName="SEVICH" duration="00:00:00.3040326" startTime="2026-12-05T01:56:49.1037152+03:00" endTime="2026-12-05T01:56:49.1037154+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1c5ed41f-d319-4609-b0e3-c433c3853a54" />
+    <UnitTestResult executionId="8bbdefd3-61f7-4dfd-9d5e-d3bdb2693ee3" testId="c3039ddf-43d2-b046-abe4-0f56a91cd888" testName="OnlineStore.Tests.Lab7ClusterTests.Test3_InitialStatusAllAvailable" computerName="SEVICH" duration="00:00:00.1411825" startTime="2026-12-05T01:56:34.2553336+03:00" endTime="2026-12-05T01:56:34.2553339+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8bbdefd3-61f7-4dfd-9d5e-d3bdb2693ee3">
+      <Output>
+        <StdOut>Все узлы в начале AVAILABLE</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e659b593-a972-4133-a702-ef5dabfeae24" testId="fa2e41d9-b8de-bdea-c328-c9b6dc81b97a" testName="OnlineStore.Tests.Lab4Tests.Test12_CreateOrder_InsufficientStock_Throws_AndNoChanges" computerName="SEVICH" duration="00:00:00.2052925" startTime="2026-12-05T01:56:48.7995219+03:00" endTime="2026-12-05T01:56:48.7995224+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e659b593-a972-4133-a702-ef5dabfeae24" />
+    <UnitTestResult executionId="114a8e0c-2060-4b4b-baed-a59d553526de" testId="567db48e-3654-f7de-acb0-9e98a7f52d2c" testName="OnlineStore.Tests.DockerTests.Test3_ReserveProduct_ConcurrentOnlyOneSucceeds" computerName="SEVICH" duration="00:00:01.2090783" startTime="2026-12-05T01:56:43.0478839+03:00" endTime="2026-12-05T01:56:43.0478845+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="114a8e0c-2060-4b4b-baed-a59d553526de">
+      <Output>
+        <StdOut>Успешных резервов: 1 (должен быть 1)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3c8f9536-32ae-46f3-8dfd-0e763656aca9" testId="19425e97-3ad5-67f7-f8ae-539b6f3bdf68" testName="OnlineStore.Tests.DockerTests.Test7_DbPathEnvVar_MechanismIsConfigured" computerName="SEVICH" duration="00:00:00.0003051" startTime="2026-12-05T01:56:43.6940868+03:00" endTime="2026-12-05T01:56:43.6940870+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3c8f9536-32ae-46f3-8dfd-0e763656aca9">
+      <Output>
+        <StdOut>DbPath (по умолчанию): C:\Users\J\AppData\Local\OnlineStore\primary.db&#xD;
+ONLINESTORE_DB_PATH поддерживается как переменная окружения (проверено при запуске сервера в Docker-контейнере).</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="99dc96e9-ddd2-438d-ab3d-fc613a76ae73" testId="4c01eccf-ed81-c547-d017-e066ceb96d9b" testName="OnlineStore.Tests.Lab7ClusterTests.Test13_ReElection_OnlyOneLeaderAfterFailure" computerName="SEVICH" duration="00:00:00.0012585" startTime="2026-12-05T01:56:34.3169789+03:00" endTime="2026-12-05T01:56:34.3169793+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99dc96e9-ddd2-438d-ab3d-fc613a76ae73">
+      <Output>
+        <StdOut>После повторного выбора одновременно ровно один Leader, старый больше не лидер</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b557ecb4-d76d-4ed0-a18a-675b1450c530" testId="52a8517f-2482-12cd-f99b-61d37cc589dc" testName="OnlineStore.Tests.Lab5ReplicationTests.Test1_InitialSeeded_PrimaryEqualsReplica" computerName="SEVICH" duration="00:00:00.2749172" startTime="2026-12-05T01:56:45.8040578+03:00" endTime="2026-12-05T01:56:45.8040583+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b557ecb4-d76d-4ed0-a18a-675b1450c530">
+      <Output>
+        <StdOut>Начальное состояние:&#xD;
+  Laptop: Primary=10, Replica=10&#xD;
+  Mouse: Primary=50, Replica=50&#xD;
+  Keyboard: Primary=30, Replica=30&#xD;
+  Заказов: Primary=0, Replica=0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2a2fd509-ca68-4ca3-b7f4-b01268619a1d" testId="30d8fdc8-036d-c6b9-70f2-8ab88e117e45" testName="OnlineStore.Tests.Lab5ReplicationTests.Test5_Failover_SelectsAvailableReplica" computerName="SEVICH" duration="00:00:00.0774388" startTime="2026-12-05T01:56:46.8554516+03:00" endTime="2026-12-05T01:56:46.8554520+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2a2fd509-ca68-4ca3-b7f4-b01268619a1d">
+      <Output>
+        <StdOut>Failover: запрос направлен в Replica</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f0f54b2e-d193-4903-b999-40171593c672" testId="392758a6-e1f6-38df-a461-2ea62715e9c7" testName="OnlineStore.Tests.Lab5ReplicationTests.Test10_BothNodesDown_ThrowsClearError" computerName="SEVICH" duration="00:00:00.1133152" startTime="2026-12-05T01:56:46.9690195+03:00" endTime="2026-12-05T01:56:46.9690201+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f0f54b2e-d193-4903-b999-40171593c672">
+      <Output>
+        <StdOut>Ошибка клиенту: Оба экземпляра данных недоступны</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="5e0ae069-c2f0-4442-b03b-ea7f00830724" testId="b8df835c-c3d2-1587-8d43-b7648f4c3191" testName="OnlineStore.Tests.DockerTests.Test1_GetProducts_ReturnsSeedData" computerName="SEVICH" duration="00:00:00.0121926" startTime="2026-12-05T01:56:43.6928911+03:00" endTime="2026-12-05T01:56:43.6928916+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e0ae069-c2f0-4442-b03b-ea7f00830724">
+      <Output>
+        <StdOut>Прочитано товаров: 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="5546d1eb-384d-4ae2-9d9b-3f04e69c0c63" testId="31310bf5-9444-d7cc-7a65-9ec12c8250e6" testName="OnlineStore.Tests.Lab7ClusterTests.Test15_PositiveVoting_ConsensusAchieved" computerName="SEVICH" duration="00:00:00.0015971" startTime="2026-12-05T01:56:34.3001010+03:00" endTime="2026-12-05T01:56:34.3001012+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5546d1eb-384d-4ae2-9d9b-3f04e69c0c63">
+      <Output>
+        <StdOut>Голосование: YES=5, Majority=3 → Консенсус достигнут: 5 &gt;= 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="045df135-2608-4f25-a918-914fb7f6c28e" testId="9cdad2b8-8898-5aad-db52-f1e8b100a937" testName="OnlineStore.Tests.Lab7ClusterTests.Test12_ReElectionAfterLeaderFailure" computerName="SEVICH" duration="00:00:00.0007785" startTime="2026-12-05T01:56:34.3198502+03:00" endTime="2026-12-05T01:56:34.3198504+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="045df135-2608-4f25-a918-914fb7f6c28e">
+      <Output>
+        <StdOut>После отказа Node 5 nouveau лидер: Node 4</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6ee3d20d-69c4-4ab6-bcd4-4fc029ef891a" testId="dc8dac21-62e1-87d8-4916-ba8e6eb5e854" testName="OnlineStore.Tests.Lab4Tests.Test7_CreateOrder_WithoutTransaction_Error_LeavesPartialChanges" computerName="SEVICH" duration="00:00:00.2435758" startTime="2026-12-05T01:56:48.5938861+03:00" endTime="2026-12-05T01:56:48.5938865+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ee3d20d-69c4-4ab6-bcd4-4fc029ef891a">
+      <Output>
+        <StdOut>Состояние БД:&#xD;
+  Товар 1 'Laptop': остаток 10&#xD;
+  Товар 2 'Mouse': остаток 50&#xD;
+  Товар 3 'Keyboard': остаток 30&#xD;
+  Заказов: 1&#xD;
+    Заказ #1: статус Created, позиций 1</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4dc1b308-9809-4755-b69b-74779472abf0" testId="d3147572-0254-e1ee-e8bd-64c6a70e19d9" testName="OnlineStore.Tests.Lab4Tests.Test8_CompareWithAndWithoutTransaction" computerName="SEVICH" duration="00:00:00.3467432" startTime="2026-12-05T01:56:49.9928715+03:00" endTime="2026-12-05T01:56:49.9928721+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4dc1b308-9809-4755-b69b-74779472abf0">
+      <Output>
+        <StdOut>Без транзакции: заказов=1, остаток=10 (было 10)&#xD;
+С транзакцией:  заказов=0, остаток=10 (было 10)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="65a007d6-700a-4480-9db1-3ab1152a5189" testId="658d1137-7fa8-630f-71b6-7b4b736af901" testName="OnlineStore.Tests.Lab7ClusterTests.Test14_MajorityNeeded_ForFiveNodesIsThree" computerName="SEVICH" duration="00:00:00.0028023" startTime="2026-12-05T01:56:34.2744044+03:00" endTime="2026-12-05T01:56:34.2744047+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="65a007d6-700a-4480-9db1-3ab1152a5189">
+      <Output>
+        <StdOut>Для 5 узлов необходимое большинство = 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f9fdb667-f254-40d9-9bdb-df85d8935e66" testId="d7347b8f-267a-92e2-2072-29d9decd010b" testName="OnlineStore.Tests.Lab7ClusterTests.Test20_CorrectWorkAfterLeaderChange" computerName="SEVICH" duration="00:00:00.0017606" startTime="2026-12-05T01:56:34.2903854+03:00" endTime="2026-12-05T01:56:34.2903860+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f9fdb667-f254-40d9-9bdb-df85d8935e66">
+      <Output>
+        <StdOut>После смены лидера на Node 4 консенсус достигнут: Консенсус достигнут: 4 &gt;= 3</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1ac05aa3-adb2-4d81-bc93-4ad3de56d661" testId="846d27a4-65cb-5ccd-dc45-f842c9d049f9" testName="OnlineStore.Tests.Lab7ClusterTests.Test1_CreateFiveNodes" computerName="SEVICH" duration="00:00:00.0004309" startTime="2026-12-05T01:56:34.2917460+03:00" endTime="2026-12-05T01:56:34.2917462+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ac05aa3-adb2-4d81-bc93-4ad3de56d661">
+      <Output>
+        <StdOut>Создано 5 узлов: Node 1 .. Node 5</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7e95b572-afde-4cf8-8d6c-e4089c0b67ea" testId="f786ff0b-80bb-1274-9c56-8fb78e7b49a7" testName="OnlineStore.Tests.Lab7ClusterTests.Test21_ExperimentsSequence" computerName="SEVICH" duration="00:00:00.0082872" startTime="2026-12-05T01:56:34.2828106+03:00" endTime="2026-12-05T01:56:34.2828110+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e95b572-afde-4cf8-8d6c-e4089c0b67ea">
+      <Output>
+        <StdOut>Эксперимент 1 (5/5): CONSENSUS ACHIEVED&#xD;
+Эксперимент 2 (4/5, лидер Node 4): CONSENSUS ACHIEVED&#xD;
+Эксперимент 3 (3/5, лидер Node 3): CONSENSUS ACHIEVED&#xD;
+Эксперимент 4 (2/5): CONSENSUS NOT ACHIEVED</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="508e3238-0661-4454-8e64-a1069528da22" testId="174b0c3e-a6db-d4d1-078f-d311141db24c" testName="OnlineStore.Tests.DockerTests.Test5_InsufficientStock_ThrowsAndNoChanges" computerName="SEVICH" duration="00:00:00.1021912" startTime="2026-12-05T01:56:43.4251686+03:00" endTime="2026-12-05T01:56:43.4251689+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="508e3238-0661-4454-8e64-a1069528da22">
+      <Output>
+        <StdOut>Ошибка insufficient stock: нет изменений в БД</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fd27a679-1dce-487a-a507-a35280c604f9" testId="1d21dcc9-0e46-e332-3e2e-9a55478095e6" testName="OnlineStore.Tests.Lab7ClusterTests.Test4_InitialRolesAllFollowers" computerName="SEVICH" duration="00:00:00.0054806" startTime="2026-12-05T01:56:34.2884890+03:00" endTime="2026-12-05T01:56:34.2884894+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd27a679-1dce-487a-a507-a35280c604f9">
+      <Output>
+        <StdOut>Все узлы в начале FOLLOWER</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="69c792ee-3be5-44f8-8bb9-9ac2d2b148b8" testId="89364aa9-3d4e-fc36-9007-287bfcc9a37d" testName="OnlineStore.Tests.Lab4Tests.Test3_ConcurrentReserve_OnlyOneClientSucceeds" computerName="SEVICH" duration="00:00:00.8957895" startTime="2026-12-05T01:56:52.4470980+03:00" endTime="2026-12-05T01:56:52.4470984+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69c792ee-3be5-44f8-8bb9-9ac2d2b148b8">
+      <Output>
+        <StdOut>Client A: SUCCESS. Остаток после резервирования: 0&#xD;
+Client B: FAIL. Товара нет в наличии (доступно: 0, требуется: 10)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="32e1c85c-828e-4049-8c46-bd4f992f5d41" testId="fe0b91e2-a626-4a6b-2226-83be494effec" testName="OnlineStore.Tests.Lab5ReplicationTests.Test6_AfterFailover_RequestsSucceedViaReplica" computerName="SEVICH" duration="00:00:00.2299986" startTime="2026-12-05T01:56:45.5288334+03:00" endTime="2026-12-05T01:56:45.5288338+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32e1c85c-828e-4049-8c46-bd4f992f5d41">
+      <Output>
+        <StdOut>Read и Update успешно выполнены через Replica</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="bdef690c-6e04-4fcf-a45c-6c1c8725d173" testId="5a25090d-229c-1e69-5f24-760abf6db4aa" testName="OnlineStore.Tests.Lab7ClusterTests.Test8_CannotElectFailedNode_AsLeader" computerName="SEVICH" duration="00:00:00.0160248" startTime="2026-12-05T01:56:34.2714338+03:00" endTime="2026-12-05T01:56:34.2714343+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bdef690c-6e04-4fcf-a45c-6c1c8725d173">
+      <Output>
+        <StdOut>Недоступный Node 5 не может быть лидером. Лидер: Node 4</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6522c971-e307-449d-9918-41d6f637ea56" testId="ac6369c3-0bd9-f80e-048b-2b0bc9d7bca6" testName="OnlineStore.Tests.Lab7ClusterTests.Test2_UniqueIds" computerName="SEVICH" duration="00:00:00.0089049" startTime="2026-12-05T01:56:34.3143393+03:00" endTime="2026-12-05T01:56:34.3143398+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6522c971-e307-449d-9918-41d6f637ea56">
+      <Output>
+        <StdOut>ID узлов: 1, 2, 3, 4, 5 — все уникальны</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="d85c93a0-675b-4242-9d4b-50a200498c1b" testId="1d83e9b2-4b4c-bd69-a061-0a3650e4de76" testName="OnlineStore.Tests.Lab7ClusterTests.Test18_VoteWithoutLeader_Fails" computerName="SEVICH" duration="00:00:02.3542015" startTime="2026-12-05T01:56:34.1159774+03:00" endTime="2026-12-05T01:56:34.1160745+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d85c93a0-675b-4242-9d4b-50a200498c1b">
+      <Output>
+        <StdOut>Голосование без лидера невозможно</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8f4012e7-0790-439e-8b73-23cb75f98ac9" testId="fe3e48cf-c270-745f-4921-9339a50f0739" testName="OnlineStore.Tests.DockerTests.Test4_InvalidProduct_ThrowsClearError" computerName="SEVICH" duration="00:00:00.0296946" startTime="2026-12-05T01:56:43.7238982+03:00" endTime="2026-12-05T01:56:43.7238985+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8f4012e7-0790-439e-8b73-23cb75f98ac9">
+      <Output>
+        <StdOut>Невалидный запрос обработан корректно: исключение без изменений в БД</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="abc3bf7e-2f76-488a-90f1-bec41f09fa61" testId="1808a65b-fd8d-c667-f57e-17a02b382591" testName="OnlineStore.Tests.Lab7ClusterTests.Test11_LeaderFailureDoesNotCrashSystem" computerName="SEVICH" duration="00:00:00.0010917" startTime="2026-12-05T01:56:34.3155845+03:00" endTime="2026-12-05T01:56:34.3155848+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="abc3bf7e-2f76-488a-90f1-bec41f09fa61">
+      <Output>
+        <StdOut>Система не упала после отказа лидера. Доступно узлов: 4</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="381f778d-ca2a-4cd7-8d64-efbb24e095a5" testId="aad7cf0b-9b08-01ca-25f3-7fbcc555a238" testName="OnlineStore.Tests.Lab4Tests.Test6_CreateOrder_WithTransaction_Rollback_CancelsBothOperations" computerName="SEVICH" duration="00:00:00.2403395" startTime="2026-12-05T01:56:51.2792477+03:00" endTime="2026-12-05T01:56:51.2792480+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="381f778d-ca2a-4cd7-8d64-efbb24e095a5">
+      <Output>
+        <StdOut>Состояние БД:&#xD;
+  Товар 1 'Laptop': остаток 10&#xD;
+  Товар 2 'Mouse': остаток 50&#xD;
+  Товар 3 'Keyboard': остаток 30&#xD;
+  Заказов: 0</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ae9670b7-b938-44c1-9d29-ae8238e489ac" testId="e2815354-3142-4a08-a9f2-4c56b471c6ae" testName="OnlineStore.Tests.Lab7ClusterTests.Test10_DetectLeaderFailure" computerName="SEVICH" duration="00:00:00.0008398" startTime="2026-12-05T01:56:34.3199952+03:00" endTime="2026-12-05T01:56:34.3199953+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ae9670b7-b938-44c1-9d29-ae8238e489ac">
+      <Output>
+        <StdOut>Обнаружен отказ лидера Node 5 → FAILED</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0005f648-d1fb-4dc9-81ed-3514b1310837" testId="efabd9c9-d516-3feb-9ce3-64cfed4f8b10" testName="OnlineStore.Tests.Lab7ClusterTests.Test9_NoAvailableNodes_NoLeader" computerName="SEVICH" duration="00:00:00.0007950" startTime="2026-12-05T01:56:34.3178834+03:00" endTime="2026-12-05T01:56:34.3178838+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0005f648-d1fb-4dc9-81ed-3514b1310837">
+      <Output>
+        <StdOut>При отсутствии доступных узлов лидер не выбирается</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8746de3f-1fa0-426b-baf9-e310b93dad64" testId="9228183b-56e3-fde9-6006-4f8d9f133d1c" testName="OnlineStore.Tests.Lab5ReplicationTests.Test11_ReplicaDown_NormalOperationContinues" computerName="SEVICH" duration="00:00:00.2001582" startTime="2026-12-05T01:56:46.0044620+03:00" endTime="2026-12-05T01:56:46.0044625+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8746de3f-1fa0-426b-baf9-e310b93dad64">
+      <Output>
+        <StdOut>Primary продолжает работать при недоступной Replica</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b862df3b-5a34-4a9b-8142-c63d79187ca4" testId="4c72c516-0bf5-2571-9b73-cdb7953b3465" testName="OnlineStore.Tests.Lab5ReplicationTests.Test7_PrimaryRecovery_NodeBackOnline" computerName="SEVICH" duration="00:00:00.1589321" startTime="2026-12-05T01:56:46.3077423+03:00" endTime="2026-12-05T01:56:46.3077427+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b862df3b-5a34-4a9b-8142-c63d79187ca4">
+      <Output>
+        <StdOut>Primary восстановлен → AVAILABLE</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8069a5b5-abd2-41e6-88d1-0be41e0e7317" testId="f9f9609c-e3aa-c9ef-6d60-674c0bd92271" testName="OnlineStore.Tests.Lab7ClusterTests.Test7_ElectLeader_LogsResult" computerName="SEVICH" duration="00:00:00.0058269" startTime="2026-12-05T01:56:34.3044109+03:00" endTime="2026-12-05T01:56:34.3044114+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8069a5b5-abd2-41e6-88d1-0be41e0e7317">
+      <Output>
+        <StdOut>Результат выборов записан в журнал</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test10_BothNodesDown_ThrowsClearError" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="392758a6-e1f6-38df-a461-2ea62715e9c7">
+      <Execution id="f0f54b2e-d193-4903-b999-40171593c672" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test10_BothNodesDown_ThrowsClearError" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test5_ElectLeader_HighestAvailableIdWins" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="12d67c47-58bc-5f7f-0b28-93191a842cf6">
+      <Execution id="544b6bb6-e7a9-4db6-b5b5-964cd365e66c" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test5_ElectLeader_HighestAvailableIdWins" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test2_Replication_AfterUpdate_CopiesMatch" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="d47083cd-65b4-62c3-ea15-8fb4590343af">
+      <Execution id="92c11537-03d0-46dd-bf75-30662cec002c" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test2_Replication_AfterUpdate_CopiesMatch" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test8_Synchronization_RemovesDivergence" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="9667bc5f-1b51-8338-3293-dc82cfb3aa6c">
+      <Execution id="478d8ed3-467f-453c-99db-e0eb7294da51" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test8_Synchronization_RemovesDivergence" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test17_ConsensusWithoutMajority_NotAchieved" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="c10d72f9-b73e-cc63-b8d6-1efd747fdc23">
+      <Execution id="98dc70e3-942f-4aff-b21a-4b40dcece250" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test17_ConsensusWithoutMajority_NotAchieved" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test19_NodeFailureHandling" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="d6b7e5a3-1699-22fd-ccfd-dddeea31f22c">
+      <Execution id="382d8a06-c9aa-486c-8744-56d07abe6f65" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test19_NodeFailureHandling" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test7_ElectLeader_LogsResult" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="f9f9609c-e3aa-c9ef-6d60-674c0bd92271">
+      <Execution id="8069a5b5-abd2-41e6-88d1-0be41e0e7317" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test7_ElectLeader_LogsResult" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test14_MajorityNeeded_ForFiveNodesIsThree" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="658d1137-7fa8-630f-71b6-7b4b736af901">
+      <Execution id="65a007d6-700a-4480-9db1-3ab1152a5189" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test14_MajorityNeeded_ForFiveNodesIsThree" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test5_InsufficientStock_ThrowsAndNoChanges" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="174b0c3e-a6db-d4d1-078f-d311141db24c">
+      <Execution id="508e3238-0661-4454-8e64-a1069528da22" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test5_InsufficientStock_ThrowsAndNoChanges" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test9_CancelOrder_RestoresStock" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="7a0fe895-0104-27cf-b11b-b07d6ba3a62a">
+      <Execution id="7f80b922-a3d5-4af8-94ca-d66f9681da4b" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test9_CancelOrder_RestoresStock" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test10_PayOrder_CreatesPaymentAndChangesStatus" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="eff15e30-088e-67be-e541-01a35c6d2dea">
+      <Execution id="b6675416-6eba-4496-9489-2996e6f93ad5" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test10_PayOrder_CreatesPaymentAndChangesStatus" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test2_CreateOrder_WithoutTransaction_ChangesStockInDatabase" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="5cee075a-b9b0-c162-4ecf-333b8803e286">
+      <Execution id="1c5ed41f-d319-4609-b0e3-c433c3853a54" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test2_CreateOrder_WithoutTransaction_ChangesStockInDatabase" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test1_InitialSeeded_PrimaryEqualsReplica" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="52a8517f-2482-12cd-f99b-61d37cc589dc">
+      <Execution id="b557ecb4-d76d-4ed0-a18a-675b1450c530" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test1_InitialSeeded_PrimaryEqualsReplica" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test20_CorrectWorkAfterLeaderChange" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="d7347b8f-267a-92e2-2072-29d9decd010b">
+      <Execution id="f9fdb667-f254-40d9-9bdb-df85d8935e66" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test20_CorrectWorkAfterLeaderChange" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test2_CreateOrder_CreatesOrderAndUpdatesStock" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="29d42eef-d8fc-73a7-043a-8111134cb043">
+      <Execution id="fd19d5be-c421-4342-bdff-4ed433b13e86" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test2_CreateOrder_CreatesOrderAndUpdatesStock" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test12_CreateOrder_InsufficientStock_Throws_AndNoChanges" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="fa2e41d9-b8de-bdea-c328-c9b6dc81b97a">
+      <Execution id="e659b593-a972-4133-a702-ef5dabfeae24" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test12_CreateOrder_InsufficientStock_Throws_AndNoChanges" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test1_CreateFiveNodes" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="846d27a4-65cb-5ccd-dc45-f842c9d049f9">
+      <Execution id="1ac05aa3-adb2-4d81-bc93-4ad3de56d661" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test1_CreateFiveNodes" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test3_SequentialUpdates_CopiesStayConsistent" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="5869cca4-b44b-c5ff-6b5b-cf1f080ba078">
+      <Execution id="45610a03-f3b0-47dd-bc59-b65842189be1" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test3_SequentialUpdates_CopiesStayConsistent" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test7_PrimaryRecovery_NodeBackOnline" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="4c72c516-0bf5-2571-9b73-cdb7953b3465">
+      <Execution id="b862df3b-5a34-4a9b-8142-c63d79187ca4" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test7_PrimaryRecovery_NodeBackOnline" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test21_ExperimentsSequence" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="f786ff0b-80bb-1274-9c56-8fb78e7b49a7">
+      <Execution id="7e95b572-afde-4cf8-8d6c-e4089c0b67ea" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test21_ExperimentsSequence" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test12_Synchronize_FailsIfNodeUnavailable" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="e806ba97-025a-371c-d3a3-4d2ede4e6d6b">
+      <Execution id="90cd4b43-0024-4cce-9a0e-6640fc580b9b" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test12_Synchronize_FailsIfNodeUnavailable" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test7_CreateOrder_WithoutTransaction_Error_LeavesPartialChanges" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="dc8dac21-62e1-87d8-4916-ba8e6eb5e854">
+      <Execution id="6ee3d20d-69c4-4ab6-bcd4-4fc029ef891a" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test7_CreateOrder_WithoutTransaction_Error_LeavesPartialChanges" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test7_DbPathEnvVar_MechanismIsConfigured" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="19425e97-3ad5-67f7-f8ae-539b6f3bdf68">
+      <Execution id="3c8f9536-32ae-46f3-8dfd-0e763656aca9" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test7_DbPathEnvVar_MechanismIsConfigured" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test3_ReserveProduct_ConcurrentOnlyOneSucceeds" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="567db48e-3654-f7de-acb0-9e98a7f52d2c">
+      <Execution id="114a8e0c-2060-4b4b-baed-a59d553526de" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test3_ReserveProduct_ConcurrentOnlyOneSucceeds" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test8_CannotElectFailedNode_AsLeader" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="5a25090d-229c-1e69-5f24-760abf6db4aa">
+      <Execution id="bdef690c-6e04-4fcf-a45c-6c1c8725d173" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test8_CannotElectFailedNode_AsLeader" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test13_ReElection_OnlyOneLeaderAfterFailure" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="4c01eccf-ed81-c547-d017-e066ceb96d9b">
+      <Execution id="99dc96e9-ddd2-438d-ab3d-fc613a76ae73" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test13_ReElection_OnlyOneLeaderAfterFailure" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test5_Failover_SelectsAvailableReplica" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="30d8fdc8-036d-c6b9-70f2-8ab88e117e45">
+      <Execution id="2a2fd509-ca68-4ca3-b7f4-b01268619a1d" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test5_Failover_SelectsAvailableReplica" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test13_CancelMissingOrder_Throws" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="db39c445-47dc-f170-bb14-dd8cbe2afded">
+      <Execution id="23f8d2e2-7963-49ce-96c5-a26a61ff8cf8" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test13_CancelMissingOrder_Throws" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test8_CompareWithAndWithoutTransaction" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="d3147572-0254-e1ee-e8bd-64c6a70e19d9">
+      <Execution id="4dc1b308-9809-4755-b69b-74779472abf0" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test8_CompareWithAndWithoutTransaction" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test1_GetProducts_ReturnsSeedData" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="b8df835c-c3d2-1587-8d43-b7648f4c3191">
+      <Execution id="5e0ae069-c2f0-4442-b03b-ea7f00830724" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test1_GetProducts_ReturnsSeedData" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test1_ReadProducts_FromDatabase" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="bf45ae81-77c1-0696-0de3-9faf018862ec">
+      <Execution id="a2d7b42c-a035-4d4e-bf6e-2e5a8ddc9542" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test1_ReadProducts_FromDatabase" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test6_AfterFailover_RequestsSucceedViaReplica" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="fe0b91e2-a626-4a6b-2226-83be494effec">
+      <Execution id="32e1c85c-828e-4049-8c46-bd4f992f5d41" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test6_AfterFailover_RequestsSucceedViaReplica" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test11_CreateOrder_MissingProduct_Throws_AndNoChanges" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="7588fdfc-9f2b-6fa2-1c97-00bcb5a728ce">
+      <Execution id="c9954d63-652d-4f8f-8922-4d8c68922c04" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test11_CreateOrder_MissingProduct_Throws_AndNoChanges" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test11_LeaderFailureDoesNotCrashSystem" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="1808a65b-fd8d-c667-f57e-17a02b382591">
+      <Execution id="abc3bf7e-2f76-488a-90f1-bec41f09fa61" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test11_LeaderFailureDoesNotCrashSystem" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test18_VoteWithoutLeader_Fails" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="1d83e9b2-4b4c-bd69-a061-0a3650e4de76">
+      <Execution id="d85c93a0-675b-4242-9d4b-50a200498c1b" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test18_VoteWithoutLeader_Fails" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test9_FullCycle_FinalStateConsistent" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="2c5035ba-b7d7-ac50-af29-3b880d3f2c6a">
+      <Execution id="39bd05fc-ce59-4d5c-ae05-eef2662a1c51" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test9_FullCycle_FinalStateConsistent" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test4_ConcurrentReserve_StockNeverNegative" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="df1949f6-a662-be73-67f3-2769dd17ba19">
+      <Execution id="a7386b98-80bd-4a6b-a0c5-c3a8c330b151" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test4_ConcurrentReserve_StockNeverNegative" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test3_InitialStatusAllAvailable" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="c3039ddf-43d2-b046-abe4-0f56a91cd888">
+      <Execution id="8bbdefd3-61f7-4dfd-9d5e-d3bdb2693ee3" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test3_InitialStatusAllAvailable" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test9_NoAvailableNodes_NoLeader" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="efabd9c9-d516-3feb-9ce3-64cfed4f8b10">
+      <Execution id="0005f648-d1fb-4dc9-81ed-3514b1310837" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test9_NoAvailableNodes_NoLeader" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test15_PositiveVoting_ConsensusAchieved" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="31310bf5-9444-d7cc-7a65-9ec12c8250e6">
+      <Execution id="5546d1eb-384d-4ae2-9d9b-3f04e69c0c63" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test15_PositiveVoting_ConsensusAchieved" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test6_CreateOrder_WithTransaction_Rollback_CancelsBothOperations" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="aad7cf0b-9b08-01ca-25f3-7fbcc555a238">
+      <Execution id="381f778d-ca2a-4cd7-8d64-efbb24e095a5" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test6_CreateOrder_WithTransaction_Rollback_CancelsBothOperations" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test2_UniqueIds" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="ac6369c3-0bd9-f80e-048b-2b0bc9d7bca6">
+      <Execution id="6522c971-e307-449d-9918-41d6f637ea56" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test2_UniqueIds" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test3_ConcurrentReserve_OnlyOneClientSucceeds" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="89364aa9-3d4e-fc36-9007-287bfcc9a37d">
+      <Execution id="69c792ee-3be5-44f8-8bb9-9ac2d2b148b8" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test3_ConcurrentReserve_OnlyOneClientSucceeds" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test5_CreateOrder_WithTransaction_Commit_SavesBothOperations" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="71ebb98a-a18b-06d6-77b4-930d1e6cdc4c">
+      <Execution id="7090f734-ba9b-4eb5-87a3-ba4ff3bad56c" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test5_CreateOrder_WithTransaction_Commit_SavesBothOperations" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test8_ReplicaDbPathEnvVar_MechanismIsConfigured" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="674654e4-3855-ad52-a188-6848ff86e7cd">
+      <Execution id="19c8276a-9ffa-435c-b560-58b5d4e26f47" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test8_ReplicaDbPathEnvVar_MechanismIsConfigured" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test4_PrimaryFailure_Detected" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="ca47ab58-43ce-5161-01e6-661e6a9da7d9">
+      <Execution id="afb33b95-d855-44a4-824e-ddb4be7c2b9d" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test4_PrimaryFailure_Detected" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test12_ReElectionAfterLeaderFailure" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="9cdad2b8-8898-5aad-db52-f1e8b100a937">
+      <Execution id="045df135-2608-4f25-a918-914fb7f6c28e" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test12_ReElectionAfterLeaderFailure" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test16_NegativeVoting_ConsensusNotAchieved" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="8d2d5d64-3910-935d-6651-4cc90c1ff0b4">
+      <Execution id="72ba6b0d-b188-43b9-9023-50328705e2d0" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test16_NegativeVoting_ConsensusNotAchieved" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test6_ElectLeader_OnlyOneLeader" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="6a1d544b-9468-aa5e-9228-7b0f170207b8">
+      <Execution id="eac629fd-1eb0-41cc-92d8-577fe01087ad" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test6_ElectLeader_OnlyOneLeader" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test4_InvalidProduct_ThrowsClearError" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="fe3e48cf-c270-745f-4921-9339a50f0739">
+      <Execution id="8f4012e7-0790-439e-8b73-23cb75f98ac9" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test4_InvalidProduct_ThrowsClearError" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.DockerTests.Test6_DataPersistsAfterReset_RecreatedToSameInitialState" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="67cc39ca-085b-3a8e-2fa1-c748f57afed1">
+      <Execution id="1fe6a9ff-d0f7-4ef5-bea5-7ffc4e931af3" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.DockerTests" name="Test6_DataPersistsAfterReset_RecreatedToSameInitialState" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab5ReplicationTests.Test11_ReplicaDown_NormalOperationContinues" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="9228183b-56e3-fde9-6006-4f8d9f133d1c">
+      <Execution id="8746de3f-1fa0-426b-baf9-e310b93dad64" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab5ReplicationTests" name="Test11_ReplicaDown_NormalOperationContinues" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test4_InitialRolesAllFollowers" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="1d21dcc9-0e46-e332-3e2e-9a55478095e6">
+      <Execution id="fd27a679-1dce-487a-a507-a35280c604f9" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test4_InitialRolesAllFollowers" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab4Tests.Test14_PayCancelledOrder_Throws" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="d99475ee-d2a8-88f1-ed63-fa615e76c20e">
+      <Execution id="36accc4c-a047-4def-91fc-ea987b7fdbc7" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab4Tests" name="Test14_PayCancelledOrder_Throws" />
+    </UnitTest>
+    <UnitTest name="OnlineStore.Tests.Lab7ClusterTests.Test10_DetectLeaderFailure" storage="d:\lessons\риот\lab10\onlinestore.tests\bin\release\net8.0\onlinestore.tests.dll" id="e2815354-3142-4a08-a9f2-4c56b471c6ae">
+      <Execution id="ae9670b7-b938-44c1-9d29-ae8238e489ac" />
+      <TestMethod codeBase="D:\LESSONS\РиОТ\Lab10\OnlineStore.Tests\bin\Release\net8.0\OnlineStore.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="OnlineStore.Tests.Lab7ClusterTests" name="Test10_DetectLeaderFailure" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="9667bc5f-1b51-8338-3293-dc82cfb3aa6c" executionId="478d8ed3-467f-453c-99db-e0eb7294da51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="12d67c47-58bc-5f7f-0b28-93191a842cf6" executionId="544b6bb6-e7a9-4db6-b5b5-964cd365e66c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca47ab58-43ce-5161-01e6-661e6a9da7d9" executionId="afb33b95-d855-44a4-824e-ddb4be7c2b9d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eff15e30-088e-67be-e541-01a35c6d2dea" executionId="b6675416-6eba-4496-9489-2996e6f93ad5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c10d72f9-b73e-cc63-b8d6-1efd747fdc23" executionId="98dc70e3-942f-4aff-b21a-4b40dcece250" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67cc39ca-085b-3a8e-2fa1-c748f57afed1" executionId="1fe6a9ff-d0f7-4ef5-bea5-7ffc4e931af3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df1949f6-a662-be73-67f3-2769dd17ba19" executionId="a7386b98-80bd-4a6b-a0c5-c3a8c330b151" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d47083cd-65b4-62c3-ea15-8fb4590343af" executionId="92c11537-03d0-46dd-bf75-30662cec002c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e806ba97-025a-371c-d3a3-4d2ede4e6d6b" executionId="90cd4b43-0024-4cce-9a0e-6640fc580b9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29d42eef-d8fc-73a7-043a-8111134cb043" executionId="fd19d5be-c421-4342-bdff-4ed433b13e86" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2c5035ba-b7d7-ac50-af29-3b880d3f2c6a" executionId="39bd05fc-ce59-4d5c-ae05-eef2662a1c51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d6b7e5a3-1699-22fd-ccfd-dddeea31f22c" executionId="382d8a06-c9aa-486c-8744-56d07abe6f65" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6a1d544b-9468-aa5e-9228-7b0f170207b8" executionId="eac629fd-1eb0-41cc-92d8-577fe01087ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d2d5d64-3910-935d-6651-4cc90c1ff0b4" executionId="72ba6b0d-b188-43b9-9023-50328705e2d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7588fdfc-9f2b-6fa2-1c97-00bcb5a728ce" executionId="c9954d63-652d-4f8f-8922-4d8c68922c04" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db39c445-47dc-f170-bb14-dd8cbe2afded" executionId="23f8d2e2-7963-49ce-96c5-a26a61ff8cf8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a0fe895-0104-27cf-b11b-b07d6ba3a62a" executionId="7f80b922-a3d5-4af8-94ca-d66f9681da4b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d99475ee-d2a8-88f1-ed63-fa615e76c20e" executionId="36accc4c-a047-4def-91fc-ea987b7fdbc7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71ebb98a-a18b-06d6-77b4-930d1e6cdc4c" executionId="7090f734-ba9b-4eb5-87a3-ba4ff3bad56c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5869cca4-b44b-c5ff-6b5b-cf1f080ba078" executionId="45610a03-f3b0-47dd-bc59-b65842189be1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="674654e4-3855-ad52-a188-6848ff86e7cd" executionId="19c8276a-9ffa-435c-b560-58b5d4e26f47" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf45ae81-77c1-0696-0de3-9faf018862ec" executionId="a2d7b42c-a035-4d4e-bf6e-2e5a8ddc9542" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cee075a-b9b0-c162-4ecf-333b8803e286" executionId="1c5ed41f-d319-4609-b0e3-c433c3853a54" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3039ddf-43d2-b046-abe4-0f56a91cd888" executionId="8bbdefd3-61f7-4dfd-9d5e-d3bdb2693ee3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa2e41d9-b8de-bdea-c328-c9b6dc81b97a" executionId="e659b593-a972-4133-a702-ef5dabfeae24" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="567db48e-3654-f7de-acb0-9e98a7f52d2c" executionId="114a8e0c-2060-4b4b-baed-a59d553526de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19425e97-3ad5-67f7-f8ae-539b6f3bdf68" executionId="3c8f9536-32ae-46f3-8dfd-0e763656aca9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c01eccf-ed81-c547-d017-e066ceb96d9b" executionId="99dc96e9-ddd2-438d-ab3d-fc613a76ae73" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="52a8517f-2482-12cd-f99b-61d37cc589dc" executionId="b557ecb4-d76d-4ed0-a18a-675b1450c530" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="30d8fdc8-036d-c6b9-70f2-8ab88e117e45" executionId="2a2fd509-ca68-4ca3-b7f4-b01268619a1d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="392758a6-e1f6-38df-a461-2ea62715e9c7" executionId="f0f54b2e-d193-4903-b999-40171593c672" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b8df835c-c3d2-1587-8d43-b7648f4c3191" executionId="5e0ae069-c2f0-4442-b03b-ea7f00830724" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="31310bf5-9444-d7cc-7a65-9ec12c8250e6" executionId="5546d1eb-384d-4ae2-9d9b-3f04e69c0c63" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9cdad2b8-8898-5aad-db52-f1e8b100a937" executionId="045df135-2608-4f25-a918-914fb7f6c28e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dc8dac21-62e1-87d8-4916-ba8e6eb5e854" executionId="6ee3d20d-69c4-4ab6-bcd4-4fc029ef891a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d3147572-0254-e1ee-e8bd-64c6a70e19d9" executionId="4dc1b308-9809-4755-b69b-74779472abf0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="658d1137-7fa8-630f-71b6-7b4b736af901" executionId="65a007d6-700a-4480-9db1-3ab1152a5189" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7347b8f-267a-92e2-2072-29d9decd010b" executionId="f9fdb667-f254-40d9-9bdb-df85d8935e66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="846d27a4-65cb-5ccd-dc45-f842c9d049f9" executionId="1ac05aa3-adb2-4d81-bc93-4ad3de56d661" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f786ff0b-80bb-1274-9c56-8fb78e7b49a7" executionId="7e95b572-afde-4cf8-8d6c-e4089c0b67ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="174b0c3e-a6db-d4d1-078f-d311141db24c" executionId="508e3238-0661-4454-8e64-a1069528da22" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d21dcc9-0e46-e332-3e2e-9a55478095e6" executionId="fd27a679-1dce-487a-a507-a35280c604f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89364aa9-3d4e-fc36-9007-287bfcc9a37d" executionId="69c792ee-3be5-44f8-8bb9-9ac2d2b148b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe0b91e2-a626-4a6b-2226-83be494effec" executionId="32e1c85c-828e-4049-8c46-bd4f992f5d41" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5a25090d-229c-1e69-5f24-760abf6db4aa" executionId="bdef690c-6e04-4fcf-a45c-6c1c8725d173" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ac6369c3-0bd9-f80e-048b-2b0bc9d7bca6" executionId="6522c971-e307-449d-9918-41d6f637ea56" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d83e9b2-4b4c-bd69-a061-0a3650e4de76" executionId="d85c93a0-675b-4242-9d4b-50a200498c1b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe3e48cf-c270-745f-4921-9339a50f0739" executionId="8f4012e7-0790-439e-8b73-23cb75f98ac9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1808a65b-fd8d-c667-f57e-17a02b382591" executionId="abc3bf7e-2f76-488a-90f1-bec41f09fa61" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aad7cf0b-9b08-01ca-25f3-7fbcc555a238" executionId="381f778d-ca2a-4cd7-8d64-efbb24e095a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e2815354-3142-4a08-a9f2-4c56b471c6ae" executionId="ae9670b7-b938-44c1-9d29-ae8238e489ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="efabd9c9-d516-3feb-9ce3-64cfed4f8b10" executionId="0005f648-d1fb-4dc9-81ed-3514b1310837" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9228183b-56e3-fde9-6006-4f8d9f133d1c" executionId="8746de3f-1fa0-426b-baf9-e310b93dad64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c72c516-0bf5-2571-9b73-cdb7953b3465" executionId="b862df3b-5a34-4a9b-8142-c63d79187ca4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f9f9609c-e3aa-c9ef-6d60-674c0bd92271" executionId="8069a5b5-abd2-41e6-88d1-0be41e0e7317" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="55" executed="55" passed="55" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.4.1+b9eacec401 (64-bit .NET 8.0.22)&#xD;
+[xUnit.net 00:00:02.12]   Discovering: OnlineStore.Tests&#xD;
+[xUnit.net 00:00:02.22]   Discovered:  OnlineStore.Tests&#xD;
+[xUnit.net 00:00:02.23]   Starting:    OnlineStore.Tests&#xD;
+[01:56:33.320] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.114] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.255] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.257] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.259] Election started&#xD;
+[01:56:34.265] Node 1 Available&#xD;
+[01:56:34.265] Node 2 Available&#xD;
+[01:56:34.265] Node 3 Available&#xD;
+[01:56:34.265] Node 4 Available&#xD;
+[01:56:34.265] Node 5 Failed&#xD;
+[01:56:34.265] Node 4 elected as LEADER&#xD;
+[01:56:34.271] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.274] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.275] Election started&#xD;
+[01:56:34.275] Node 1 Available&#xD;
+[01:56:34.275] Node 2 Available&#xD;
+[01:56:34.275] Node 3 Available&#xD;
+[01:56:34.275] Node 4 Available&#xD;
+[01:56:34.275] Node 5 Available&#xD;
+[01:56:34.275] Node 5 elected as LEADER&#xD;
+[01:56:34.278] Leader Node 5 \u001a PROPOSE ConfigurationVersion=10&#xD;
+[01:56:34.279] Node 1 \u001a YES&#xD;
+[01:56:34.279] Node 2 \u001a YES&#xD;
+[01:56:34.279] Node 3 \u001a YES&#xD;
+[01:56:34.279] Node 4 \u001a YES&#xD;
+[01:56:34.279] Node 5 \u001a YES&#xD;
+[01:56:34.279] YES = 5&#xD;
+[01:56:34.279] Majority = 3&#xD;
+[01:56:34.279] CONSENSUS ACHIEVED&#xD;
+[01:56:34.280] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.280] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.281] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.281] Election started&#xD;
+[01:56:34.282] Node 1 Available&#xD;
+[01:56:34.282] Node 2 Available&#xD;
+[01:56:34.282] Node 3 Available&#xD;
+[01:56:34.282] Node 4 Available&#xD;
+[01:56:34.282] Node 5 Failed&#xD;
+[01:56:34.282] Node 4 elected as LEADER&#xD;
+[01:56:34.282] Leader Node 4 \u001a PROPOSE ConfigurationVersion=11&#xD;
+[01:56:34.282] Node 1 \u001a YES&#xD;
+[01:56:34.282] Node 2 \u001a YES&#xD;
+[01:56:34.282] Node 3 \u001a YES&#xD;
+[01:56:34.282] Node 4 \u001a YES&#xD;
+[01:56:34.282] YES = 4&#xD;
+[01:56:34.282] Majority = 3&#xD;
+[01:56:34.282] CONSENSUS ACHIEVED&#xD;
+[01:56:34.282] Node 4 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.282] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.282] Node 3 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.282] Election started&#xD;
+[01:56:34.282] Node 1 Available&#xD;
+[01:56:34.282] Node 2 Available&#xD;
+[01:56:34.282] Node 3 Available&#xD;
+[01:56:34.282] Node 4 Failed&#xD;
+[01:56:34.282] Node 5 Failed&#xD;
+[01:56:34.282] Node 3 elected as LEADER&#xD;
+[01:56:34.282] Leader Node 3 \u001a PROPOSE ConfigurationVersion=12&#xD;
+[01:56:34.282] Node 1 \u001a YES&#xD;
+[01:56:34.282] Node 2 \u001a YES&#xD;
+[01:56:34.282] Node 3 \u001a YES&#xD;
+[01:56:34.282] YES = 3&#xD;
+[01:56:34.282] Majority = 3&#xD;
+[01:56:34.282] CONSENSUS ACHIEVED&#xD;
+[01:56:34.282] Node 3 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.282] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.282] Node 2 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.282] Leader Node 2 \u001a PROPOSE ConfigurationVersion=13&#xD;
+[01:56:34.282] Node 1 \u001a YES&#xD;
+[01:56:34.282] Node 2 \u001a YES&#xD;
+[01:56:34.282] YES = 2&#xD;
+[01:56:34.282] Majority = 3&#xD;
+[01:56:34.282] CONSENSUS NOT ACHIEVED&#xD;
+[01:56:34.282] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.288] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.289] Election started&#xD;
+[01:56:34.289] Node 1 Available&#xD;
+[01:56:34.289] Node 2 Available&#xD;
+[01:56:34.289] Node 3 Available&#xD;
+[01:56:34.289] Node 4 Available&#xD;
+[01:56:34.289] Node 5 Available&#xD;
+[01:56:34.289] Node 5 elected as LEADER&#xD;
+[01:56:34.289] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.289] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.289] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.289] Election started&#xD;
+[01:56:34.289] Node 1 Available&#xD;
+[01:56:34.289] Node 2 Available&#xD;
+[01:56:34.289] Node 3 Available&#xD;
+[01:56:34.289] Node 4 Available&#xD;
+[01:56:34.289] Node 5 Failed&#xD;
+[01:56:34.289] Node 4 elected as LEADER&#xD;
+[01:56:34.289] Leader Node 4 \u001a PROPOSE ConfigurationVersion=11&#xD;
+[01:56:34.289] Node 1 \u001a YES&#xD;
+[01:56:34.289] Node 2 \u001a YES&#xD;
+[01:56:34.289] Node 3 \u001a YES&#xD;
+[01:56:34.289] Node 4 \u001a YES&#xD;
+[01:56:34.289] YES = 4&#xD;
+[01:56:34.289] Majority = 3&#xD;
+[01:56:34.289] CONSENSUS ACHIEVED&#xD;
+[01:56:34.290] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.290] Election started&#xD;
+[01:56:34.290] Node 1 Available&#xD;
+[01:56:34.290] Node 2 Available&#xD;
+[01:56:34.290] Node 3 Available&#xD;
+[01:56:34.290] Node 4 Available&#xD;
+[01:56:34.290] Node 5 Available&#xD;
+[01:56:34.290] Node 5 elected as LEADER&#xD;
+[01:56:34.291] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.291] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.292] Election started&#xD;
+[01:56:34.292] Node 1 Available&#xD;
+[01:56:34.292] Node 2 Available&#xD;
+[01:56:34.292] Node 3 Available&#xD;
+[01:56:34.292] Node 4 Available&#xD;
+[01:56:34.292] Node 5 Available&#xD;
+[01:56:34.292] Node 5 elected as LEADER&#xD;
+[01:56:34.292] Node 3 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.292] Node 4 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.292] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.292] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.292] Node 2 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.292] Leader Node 2 \u001a PROPOSE ConfigurationVersion=13&#xD;
+[01:56:34.292] Node 1 \u001a YES&#xD;
+[01:56:34.292] Node 2 \u001a YES&#xD;
+[01:56:34.292] YES = 2&#xD;
+[01:56:34.292] Majority = 3&#xD;
+[01:56:34.292] CONSENSUS NOT ACHIEVED&#xD;
+[01:56:34.292] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.294] Election started&#xD;
+[01:56:34.294] Node 1 Available&#xD;
+[01:56:34.294] Node 2 Available&#xD;
+[01:56:34.294] Node 3 Available&#xD;
+[01:56:34.294] Node 4 Available&#xD;
+[01:56:34.294] Node 5 Available&#xD;
+[01:56:34.294] Node 5 elected as LEADER&#xD;
+[01:56:34.294] Node 4 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.295] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.295] Election started&#xD;
+[01:56:34.296] Node 1 Available&#xD;
+[01:56:34.296] Node 2 Available&#xD;
+[01:56:34.296] Node 3 Available&#xD;
+[01:56:34.296] Node 4 Available&#xD;
+[01:56:34.296] Node 5 Available&#xD;
+[01:56:34.296] Node 5 elected as LEADER&#xD;
+[01:56:34.296] Node 3 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.296] Node 4 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.296] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.296] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.296] Node 2 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.296] Leader Node 2 \u001a PROPOSE ConfigurationVersion=10&#xD;
+[01:56:34.296] Node 1 \u001a YES&#xD;
+[01:56:34.296] Node 2 \u001a YES&#xD;
+[01:56:34.296] YES = 2&#xD;
+[01:56:34.296] Majority = 3&#xD;
+[01:56:34.296] CONSENSUS NOT ACHIEVED&#xD;
+[01:56:34.296] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.297] Election started&#xD;
+[01:56:34.297] Node 1 Available&#xD;
+[01:56:34.297] Node 2 Available&#xD;
+[01:56:34.297] Node 3 Available&#xD;
+[01:56:34.297] Node 4 Available&#xD;
+[01:56:34.297] Node 5 Available&#xD;
+[01:56:34.297] Node 5 elected as LEADER&#xD;
+[01:56:34.297] Leader Node 5 \u001a PROPOSE ConfigurationVersion=10&#xD;
+[01:56:34.297] Node 1 \u001a YES&#xD;
+[01:56:34.297] Node 2 \u001a YES&#xD;
+[01:56:34.297] Node 3 \u001a YES&#xD;
+[01:56:34.297] Node 4 \u001a YES&#xD;
+[01:56:34.297] Node 5 \u001a YES&#xD;
+[01:56:34.297] YES = 5&#xD;
+[01:56:34.297] Majority = 3&#xD;
+[01:56:34.297] CONSENSUS ACHIEVED&#xD;
+[01:56:34.298] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.299] Election started&#xD;
+[01:56:34.299] Node 1 Available&#xD;
+[01:56:34.299] Node 2 Available&#xD;
+[01:56:34.299] Node 3 Available&#xD;
+[01:56:34.299] Node 4 Available&#xD;
+[01:56:34.299] Node 5 Available&#xD;
+[01:56:34.299] Node 5 elected as LEADER&#xD;
+[01:56:34.304] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.304] Election started&#xD;
+[01:56:34.304] Node 1 Available&#xD;
+[01:56:34.305] Node 2 Available&#xD;
+[01:56:34.305] Node 3 Available&#xD;
+[01:56:34.305] Node 4 Available&#xD;
+[01:56:34.305] Node 5 Available&#xD;
+[01:56:34.305] Node 5 elected as LEADER&#xD;
+[01:56:34.305] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.314] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.314] Election started&#xD;
+[01:56:34.314] Node 1 Available&#xD;
+[01:56:34.314] Node 2 Available&#xD;
+[01:56:34.314] Node 3 Available&#xD;
+[01:56:34.314] Node 4 Available&#xD;
+[01:56:34.314] Node 5 Available&#xD;
+[01:56:34.314] Node 5 elected as LEADER&#xD;
+[01:56:34.314] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.314] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.315] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.315] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.316] Election started&#xD;
+[01:56:34.316] Node 1 Available&#xD;
+[01:56:34.316] Node 2 Available&#xD;
+[01:56:34.316] Node 3 Available&#xD;
+[01:56:34.316] Node 4 Available&#xD;
+[01:56:34.316] Node 5 Available&#xD;
+[01:56:34.316] Node 5 elected as LEADER&#xD;
+[01:56:34.316] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.316] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.316] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.316] Election started&#xD;
+[01:56:34.316] Node 1 Available&#xD;
+[01:56:34.316] Node 2 Available&#xD;
+[01:56:34.316] Node 3 Available&#xD;
+[01:56:34.316] Node 4 Available&#xD;
+[01:56:34.316] Node 5 Failed&#xD;
+[01:56:34.316] Node 4 elected as LEADER&#xD;
+[01:56:34.316] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.317] Node 1 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.317] Node 2 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.317] Node 3 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.317] Node 4 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.317] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.317] Election started&#xD;
+[01:56:34.317] Node 1 Failed&#xD;
+[01:56:34.317] Node 2 Failed&#xD;
+[01:56:34.317] Node 3 Failed&#xD;
+[01:56:34.317] Node 4 Failed&#xD;
+[01:56:34.317] Node 5 Failed&#xD;
+[01:56:34.317] ��� ����㯭�� 㧫�� - ����� �� ��࠭&#xD;
+[01:56:34.317] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.318] Election started&#xD;
+[01:56:34.318] Node 1 Available&#xD;
+[01:56:34.318] Node 2 Available&#xD;
+[01:56:34.318] Node 3 Available&#xD;
+[01:56:34.318] Node 4 Available&#xD;
+[01:56:34.318] Node 5 Available&#xD;
+[01:56:34.318] Node 5 elected as LEADER&#xD;
+[01:56:34.318] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.318] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.318] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:34.318] Election started&#xD;
+[01:56:34.318] Node 1 Available&#xD;
+[01:56:34.318] Node 2 Available&#xD;
+[01:56:34.318] Node 3 Available&#xD;
+[01:56:34.318] Node 4 Available&#xD;
+[01:56:34.318] Node 5 Failed&#xD;
+[01:56:34.318] Node 4 elected as LEADER&#xD;
+[01:56:34.318] ���⥬� ���樠����஢���: ᮧ���� 5 㧫�� (Node 1..5), �� AVAILABLE / FOLLOWER&#xD;
+[01:56:34.319] Election started&#xD;
+[01:56:34.319] Node 1 Available&#xD;
+[01:56:34.319] Node 2 Available&#xD;
+[01:56:34.319] Node 3 Available&#xD;
+[01:56:34.319] Node 4 Available&#xD;
+[01:56:34.319] Node 5 Available&#xD;
+[01:56:34.319] Node 5 elected as LEADER&#xD;
+[01:56:34.319] Node 5 \u001a FAILED (������஢���� �⪠��)&#xD;
+[01:56:34.319] ����� ��襤訩 �� ���� - ����� ����୮�� �롮�&#xD;
+[01:56:34.319] Node 4 elected as LEADER (��᫥ �⪠��)&#xD;
+[01:56:41.843] Client A \u001a START Reserve&#xD;
+[01:56:41.843] Client B \u001a START Reserve&#xD;
+[01:56:41.844] Client A \u001a LOCK&#xD;
+[01:56:41.845] REPLICATION \u001a CHECK: Client A \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:41.918] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:41.918] Client A \u001a Using Primary&#xD;
+[01:56:41.996] Client A \u001a CHECK - Available = 10&#xD;
+[01:56:42.321] Client A \u001a SUCCESS - New Available = 0 (Primary)&#xD;
+[01:56:42.322] REPLICATION \u001a START: Client A \u001a ReserveProduct&#xD;
+[01:56:42.664] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:42.664] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:42.664] Client A \u001a UNLOCK&#xD;
+[01:56:42.664] Client B \u001a LOCK&#xD;
+[01:56:42.664] REPLICATION \u001a CHECK: Client B \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:42.673] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:42.673] Client B \u001a Using Primary&#xD;
+[01:56:42.687] Client B \u001a CHECK - Available = 0&#xD;
+[01:56:42.990] Client B \u001a FAIL - �������筮 ⮢�� (Available = 0)&#xD;
+[01:56:42.990] Client B \u001a UNLOCK&#xD;
+[01:56:43.049] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:43.058] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.287] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:43.295] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.359] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:43.360] Server \u001a LOCK&#xD;
+[01:56:43.360] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:43.371] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.371] Server \u001a Using Primary&#xD;
+[01:56:43.396] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:43.416] Server \u001a ROLLBACK&#xD;
+[01:56:43.416] Server \u001a UNLOCK&#xD;
+[01:56:43.430] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:43.430] Server \u001a LOCK&#xD;
+[01:56:43.430] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:43.433] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.433] Server \u001a Using Primary&#xD;
+[01:56:43.437] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:43.520] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:43.530] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:43.539] Server \u001a COMMIT&#xD;
+[01:56:43.544] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:43.593] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:43.593] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:43.593] Server \u001a UNLOCK&#xD;
+[01:56:43.606] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:43.611] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.681] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:43.686] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.701] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:43.701] Server \u001a LOCK&#xD;
+[01:56:43.701] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:43.706] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.706] Server \u001a Using Primary&#xD;
+[01:56:43.715] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:43.718] Server \u001a ROLLBACK&#xD;
+[01:56:43.718] Server \u001a UNLOCK&#xD;
+[01:56:43.853] Client 1 \u001a START Reserve&#xD;
+[01:56:43.853] Client 1 \u001a LOCK&#xD;
+[01:56:43.853] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:43.858] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:43.858] Client 1 \u001a Using Primary&#xD;
+[01:56:43.864] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:43.875] Client 1 \u001a SUCCESS - New Available = 8 (Primary)&#xD;
+[01:56:43.875] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:43.905] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:43.905] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:43.905] Client 1 \u001a UNLOCK&#xD;
+[01:56:43.928] Primary \u001a UNAVAILABLE&#xD;
+[01:56:43.928] Client 2 \u001a START Reserve&#xD;
+[01:56:43.928] Client 2 \u001a LOCK&#xD;
+[01:56:43.928] REPLICATION \u001a CHECK: Client 2 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:43.928] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Client 2 \u001a ReserveProduct)&#xD;
+[01:56:43.928] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:43.934] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:43.934] Client 2 \u001a Using Replica&#xD;
+[01:56:43.939] Client 2 \u001a CHECK - Available = 8&#xD;
+[01:56:43.950] Client 2 \u001a SUCCESS - New Available = 5 (Replica)&#xD;
+[01:56:43.950] Client 2 \u001a ��������� �믮����� � Replica (failover) - Primary ������ ����� �� Recovery&#xD;
+[01:56:43.950] Client 2 \u001a UNLOCK&#xD;
+[01:56:43.961] Primary \u001a AVAILABLE&#xD;
+[01:56:43.964] REPLICATION \u001a SYNC START: ����⠭������� ᮣ��ᮢ������ ��᫥ �⪠��&#xD;
+[01:56:43.998] REPLICATION \u001a SYNC: �����㦥�� ��宦�����: ⮢�� 1 'Laptop': Primary=8, Replica=5&#xD;
+[01:56:44.038] REPLICATION \u001a SYNC SUCCESS: Replica \u001a Primary, Primary = Replica&#xD;
+[01:56:44.038] Client 1 \u001a START Reserve&#xD;
+[01:56:44.038] Client 1 \u001a LOCK&#xD;
+[01:56:44.038] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:44.044] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:44.044] Client 1 \u001a Using Primary&#xD;
+[01:56:44.050] Client 1 \u001a CHECK - Available = 5&#xD;
+[01:56:44.061] Client 1 \u001a SUCCESS - New Available = 4 (Primary)&#xD;
+[01:56:44.061] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:44.092] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:44.092] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:44.092] Client 1 \u001a UNLOCK&#xD;
+[01:56:45.137] Client 1 \u001a START Reserve&#xD;
+[01:56:45.137] Client 1 \u001a LOCK&#xD;
+[01:56:45.137] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:45.144] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:45.144] Client 1 \u001a Using Primary&#xD;
+[01:56:45.153] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:45.168] Client 1 \u001a SUCCESS - New Available = 7 (Primary)&#xD;
+[01:56:45.168] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:45.204] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:45.204] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:45.204] Client 1 \u001a UNLOCK&#xD;
+[01:56:45.468] Primary \u001a UNAVAILABLE&#xD;
+[01:56:45.468] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:45.468] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Server \u001a GetProducts)&#xD;
+[01:56:45.468] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:45.475] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:45.494] Client 1 \u001a START Reserve&#xD;
+[01:56:45.494] Client 1 \u001a LOCK&#xD;
+[01:56:45.494] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:45.494] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Client 1 \u001a ReserveProduct)&#xD;
+[01:56:45.494] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:45.501] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:45.501] Client 1 \u001a Using Replica&#xD;
+[01:56:45.508] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:45.521] Client 1 \u001a SUCCESS - New Available = 8 (Replica)&#xD;
+[01:56:45.521] Client 1 \u001a ��������� �믮����� � Replica (failover) - Primary ������ ����� �� Recovery&#xD;
+[01:56:45.521] Client 1 \u001a UNLOCK&#xD;
+[01:56:45.528] Primary \u001a AVAILABLE&#xD;
+[01:56:45.963] Replica \u001a UNAVAILABLE&#xD;
+[01:56:45.963] Client 1 \u001a START Reserve&#xD;
+[01:56:45.963] Client 1 \u001a LOCK&#xD;
+[01:56:45.963] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:45.971] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:45.971] Client 1 \u001a Using Primary&#xD;
+[01:56:45.977] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:45.993] Client 1 \u001a SUCCESS - New Available = 8 (Primary)&#xD;
+[01:56:45.993] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:45.993] REPLICATION \u001a FAIL: Replica ������㯭� (��������� ������� � Primary)&#xD;
+[01:56:45.993] Client 1 \u001a Replication \u001a FAIL (Replica ������㯭�)&#xD;
+[01:56:45.993] Client 1 \u001a UNLOCK&#xD;
+[01:56:46.004] Replica \u001a AVAILABLE&#xD;
+[01:56:46.146] Primary \u001a UNAVAILABLE&#xD;
+[01:56:46.146] REPLICATION \u001a SYNC START: ����⠭������� ᮣ��ᮢ������ ��᫥ �⪠��&#xD;
+[01:56:46.146] REPLICATION \u001a SYNC FAIL: ��� ��������� ������ ���� ����㯭�&#xD;
+[01:56:46.146] Primary \u001a AVAILABLE&#xD;
+[01:56:46.292] Primary \u001a UNAVAILABLE&#xD;
+[01:56:46.292] Primary \u001a AVAILABLE&#xD;
+[01:56:46.476] Client 1 \u001a START Reserve&#xD;
+[01:56:46.476] Client 1 \u001a LOCK&#xD;
+[01:56:46.476] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:46.485] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:46.485] Client 1 \u001a Using Primary&#xD;
+[01:56:46.492] Client 1 \u001a CHECK - Available = 50&#xD;
+[01:56:46.513] Client 1 \u001a SUCCESS - New Available = 48 (Primary)&#xD;
+[01:56:46.513] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:46.567] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:46.568] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:46.568] Client 1 \u001a UNLOCK&#xD;
+[01:56:46.589] Client 1 \u001a START Reserve&#xD;
+[01:56:46.589] Client 1 \u001a LOCK&#xD;
+[01:56:46.589] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:46.599] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:46.600] Client 1 \u001a Using Primary&#xD;
+[01:56:46.612] Client 1 \u001a CHECK - Available = 48&#xD;
+[01:56:46.630] Client 1 \u001a SUCCESS - New Available = 47 (Primary)&#xD;
+[01:56:46.630] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:46.685] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:46.685] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:46.685] Client 1 \u001a UNLOCK&#xD;
+[01:56:46.695] Client 1 \u001a START Reserve&#xD;
+[01:56:46.695] Client 1 \u001a LOCK&#xD;
+[01:56:46.695] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:46.701] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:46.701] Client 1 \u001a Using Primary&#xD;
+[01:56:46.706] Client 1 \u001a CHECK - Available = 47&#xD;
+[01:56:46.715] Client 1 \u001a SUCCESS - New Available = 43 (Primary)&#xD;
+[01:56:46.715] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:46.736] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:46.736] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:46.736] Client 1 \u001a UNLOCK&#xD;
+[01:56:46.849] Primary \u001a UNAVAILABLE&#xD;
+[01:56:46.849] REPLICATION \u001a CHECK: Client 1 \u001a Read: Primary CHECK&#xD;
+[01:56:46.849] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Client 1 \u001a Read)&#xD;
+[01:56:46.849] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:46.852] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:46.855] Primary \u001a AVAILABLE&#xD;
+[01:56:46.968] Primary \u001a UNAVAILABLE&#xD;
+[01:56:46.968] Replica \u001a UNAVAILABLE&#xD;
+[01:56:46.968] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:46.968] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Server \u001a GetProducts)&#xD;
+[01:56:46.968] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:46.968] REPLICATION \u001a FAILOVER FAIL: ��� ��������� ������㯭�&#xD;
+[01:56:46.969] Primary \u001a AVAILABLE&#xD;
+[01:56:46.969] Replica \u001a AVAILABLE&#xD;
+[01:56:47.134] Primary \u001a UNAVAILABLE&#xD;
+[01:56:47.144] Primary \u001a AVAILABLE&#xD;
+[01:56:47.304] Primary \u001a UNAVAILABLE&#xD;
+[01:56:47.304] Client 1 \u001a START Reserve&#xD;
+[01:56:47.304] Client 1 \u001a LOCK&#xD;
+[01:56:47.304] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:47.304] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Client 1 \u001a ReserveProduct)&#xD;
+[01:56:47.304] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:47.312] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:47.312] Client 1 \u001a Using Replica&#xD;
+[01:56:47.321] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:47.342] Client 1 \u001a SUCCESS - New Available = 7 (Replica)&#xD;
+[01:56:47.342] Client 1 \u001a ��������� �믮����� � Replica (failover) - Primary ������ ����� �� Recovery&#xD;
+[01:56:47.342] Client 1 \u001a UNLOCK&#xD;
+[01:56:47.342] Client 2 \u001a START Reserve&#xD;
+[01:56:47.342] Client 2 \u001a LOCK&#xD;
+[01:56:47.342] REPLICATION \u001a CHECK: Client 2 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:47.342] REPLICATION \u001a FAILOVER START: Primary UNAVAILABLE (Client 2 \u001a ReserveProduct)&#xD;
+[01:56:47.342] REPLICATION \u001a CHECK: Replica CHECK&#xD;
+[01:56:47.352] REPLICATION \u001a FAILOVER SUCCESS: Replica AVAILABLE - ����� ��७��ࠢ��� � Replica&#xD;
+[01:56:47.352] Client 2 \u001a Using Replica&#xD;
+[01:56:47.361] Client 2 \u001a CHECK - Available = 50&#xD;
+[01:56:47.376] Client 2 \u001a SUCCESS - New Available = 45 (Replica)&#xD;
+[01:56:47.376] Client 2 \u001a ��������� �믮����� � Replica (failover) - Primary ������ ����� �� Recovery&#xD;
+[01:56:47.376] Client 2 \u001a UNLOCK&#xD;
+[01:56:47.402] Primary \u001a AVAILABLE&#xD;
+[01:56:47.402] REPLICATION \u001a SYNC START: ����⠭������� ᮣ��ᮢ������ ��᫥ �⪠��&#xD;
+[01:56:47.449] REPLICATION \u001a SYNC: �����㦥�� ��宦�����: ⮢�� 1 'Laptop': Primary=10, Replica=7; ⮢�� 2 'Mouse': Primary=50, Replica=45&#xD;
+[01:56:47.493] REPLICATION \u001a SYNC SUCCESS: Replica \u001a Primary, Primary = Replica&#xD;
+[01:56:47.712] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:47.712] Server \u001a LOCK&#xD;
+[01:56:47.712] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:47.718] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:47.718] Server \u001a Using Primary&#xD;
+[01:56:47.726] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:47.730] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:47.731] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:47.739] Server \u001a COMMIT&#xD;
+[01:56:47.739] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:47.774] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:47.774] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:47.774] Server \u001a UNLOCK&#xD;
+[01:56:47.784] REPLICATION \u001a CHECK: Server \u001a CancelOrder: Primary CHECK&#xD;
+[01:56:47.789] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:47.866] REPLICATION \u001a START: Server \u001a CancelOrder&#xD;
+[01:56:47.918] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:47.918] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:47.924] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:47.930] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.132] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:48.132] Server \u001a LOCK&#xD;
+[01:56:48.132] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:48.140] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.140] Server \u001a Using Primary&#xD;
+[01:56:48.151] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:48.154] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:48.156] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:48.165] Server \u001a COMMIT&#xD;
+[01:56:48.165] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:48.208] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:48.208] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:48.208] Server \u001a UNLOCK&#xD;
+[01:56:48.211] REPLICATION \u001a CHECK: Server \u001a PayOrder: Primary CHECK&#xD;
+[01:56:48.223] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.274] REPLICATION \u001a START: Server \u001a PayOrder&#xD;
+[01:56:48.321] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:48.321] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:48.321] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:48.328] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.510] Server \u001a START CreateOrder (transaction=False, error=True)&#xD;
+[01:56:48.510] Server \u001a LOCK&#xD;
+[01:56:48.510] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:48.517] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.518] Server \u001a Using Primary&#xD;
+[01:56:48.525] Server \u001a WITHOUT TRANSACTION&#xD;
+[01:56:48.549] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:48.549] Server \u001a Operation 2 (UpdateStock) \u001a ERROR (�����⢥���� �訡��)&#xD;
+[01:56:48.549] Server \u001a ERROR - ��������� ����樨 1 ��⠫��� � �� (��� �࠭���樨)&#xD;
+[01:56:48.549] Server \u001a UNLOCK&#xD;
+[01:56:48.549] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:48.557] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.759] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:48.759] Server \u001a LOCK&#xD;
+[01:56:48.759] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:48.768] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.768] Server \u001a Using Primary&#xD;
+[01:56:48.778] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:48.783] Server \u001a ROLLBACK&#xD;
+[01:56:48.783] Server \u001a UNLOCK&#xD;
+[01:56:48.985] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:48.985] Server \u001a LOCK&#xD;
+[01:56:48.985] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:48.995] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:48.995] Server \u001a Using Primary&#xD;
+[01:56:49.007] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:49.011] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:49.013] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:49.023] Server \u001a COMMIT&#xD;
+[01:56:49.023] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:49.073] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:49.073] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:49.073] Server \u001a UNLOCK&#xD;
+[01:56:49.086] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:49.091] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.180] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:49.180] Server \u001a LOCK&#xD;
+[01:56:49.180] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:49.184] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.184] Server \u001a Using Primary&#xD;
+[01:56:49.187] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:49.188] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:49.188] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:49.195] Server \u001a COMMIT&#xD;
+[01:56:49.195] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:49.212] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:49.212] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:49.212] Server \u001a UNLOCK&#xD;
+[01:56:49.212] REPLICATION \u001a CHECK: Server \u001a CancelOrder: Primary CHECK&#xD;
+[01:56:49.215] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.224] REPLICATION \u001a START: Server \u001a CancelOrder&#xD;
+[01:56:49.248] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:49.248] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:49.249] REPLICATION \u001a CHECK: Server \u001a PayOrder: Primary CHECK&#xD;
+[01:56:49.252] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.256] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:49.259] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.403] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:49.403] Server \u001a LOCK&#xD;
+[01:56:49.403] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:49.409] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.409] Server \u001a Using Primary&#xD;
+[01:56:49.418] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:49.421] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:49.422] Server \u001a Operation 2 (UpdateStock) \u001a SUCCESS&#xD;
+[01:56:49.435] Server \u001a COMMIT&#xD;
+[01:56:49.435] REPLICATION \u001a START: Server \u001a CreateOrder&#xD;
+[01:56:49.473] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:49.473] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:49.473] Server \u001a UNLOCK&#xD;
+[01:56:49.473] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:49.479] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.637] REPLICATION \u001a CHECK: Server \u001a GetProducts: Primary CHECK&#xD;
+[01:56:49.641] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.764] Server \u001a START CreateOrder (transaction=False, error=True)&#xD;
+[01:56:49.764] Server \u001a LOCK&#xD;
+[01:56:49.764] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:49.771] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.771] Server \u001a Using Primary&#xD;
+[01:56:49.776] Server \u001a WITHOUT TRANSACTION&#xD;
+[01:56:49.794] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:49.794] Server \u001a Operation 2 (UpdateStock) \u001a ERROR (�����⢥���� �訡��)&#xD;
+[01:56:49.794] Server \u001a ERROR - ��������� ����樨 1 ��⠫��� � �� (��� �࠭���樨)&#xD;
+[01:56:49.794] Server \u001a UNLOCK&#xD;
+[01:56:49.947] Server \u001a START CreateOrder (transaction=True, error=True)&#xD;
+[01:56:49.947] Server \u001a LOCK&#xD;
+[01:56:49.947] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:49.956] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:49.957] Server \u001a Using Primary&#xD;
+[01:56:49.969] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:49.972] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:49.972] Server \u001a Operation 2 (UpdateStock) \u001a ERROR (�����⢥���� �訡��)&#xD;
+[01:56:49.975] Server \u001a ROLLBACK&#xD;
+[01:56:49.975] Server \u001a UNLOCK&#xD;
+[01:56:50.189] Client 1 \u001a START Reserve&#xD;
+[01:56:50.189] Client 1 \u001a LOCK&#xD;
+[01:56:50.189] Client 2 \u001a START Reserve&#xD;
+[01:56:50.189] REPLICATION \u001a CHECK: Client 1 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:50.189] Client 3 \u001a START Reserve&#xD;
+[01:56:50.190] Client 4 \u001a START Reserve&#xD;
+[01:56:50.191] Client 5 \u001a START Reserve&#xD;
+[01:56:50.199] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:50.199] Client 1 \u001a Using Primary&#xD;
+[01:56:50.209] Client 1 \u001a CHECK - Available = 10&#xD;
+[01:56:50.331] Client 1 \u001a SUCCESS - New Available = 7 (Primary)&#xD;
+[01:56:50.331] REPLICATION \u001a START: Client 1 \u001a ReserveProduct&#xD;
+[01:56:50.375] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:50.375] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:50.375] Client 1 \u001a UNLOCK&#xD;
+[01:56:50.375] Client 2 \u001a LOCK&#xD;
+[01:56:50.375] REPLICATION \u001a CHECK: Client 2 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:50.384] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:50.384] Client 2 \u001a Using Primary&#xD;
+[01:56:50.392] Client 2 \u001a CHECK - Available = 7&#xD;
+[01:56:50.524] Client 2 \u001a SUCCESS - New Available = 4 (Primary)&#xD;
+[01:56:50.524] REPLICATION \u001a START: Client 2 \u001a ReserveProduct&#xD;
+[01:56:50.570] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:50.570] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:50.570] Client 2 \u001a UNLOCK&#xD;
+[01:56:50.570] Client 3 \u001a LOCK&#xD;
+[01:56:50.570] REPLICATION \u001a CHECK: Client 3 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:50.578] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:50.578] Client 3 \u001a Using Primary&#xD;
+[01:56:50.587] Client 3 \u001a CHECK - Available = 4&#xD;
+[01:56:50.707] Client 3 \u001a SUCCESS - New Available = 1 (Primary)&#xD;
+[01:56:50.707] REPLICATION \u001a START: Client 3 \u001a ReserveProduct&#xD;
+[01:56:50.753] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:50.753] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:50.753] Client 3 \u001a UNLOCK&#xD;
+[01:56:50.753] Client 4 \u001a LOCK&#xD;
+[01:56:50.753] REPLICATION \u001a CHECK: Client 4 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:50.763] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:50.763] Client 4 \u001a Using Primary&#xD;
+[01:56:50.773] Client 4 \u001a CHECK - Available = 1&#xD;
+[01:56:50.881] Client 4 \u001a FAIL - �������筮 ⮢�� (Available = 1)&#xD;
+[01:56:50.882] Client 4 \u001a UNLOCK&#xD;
+[01:56:50.882] Client 5 \u001a LOCK&#xD;
+[01:56:50.882] REPLICATION \u001a CHECK: Client 5 \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:50.890] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:50.890] Client 5 \u001a Using Primary&#xD;
+[01:56:50.901] Client 5 \u001a CHECK - Available = 1&#xD;
+[01:56:51.007] Client 5 \u001a FAIL - �������筮 ⮢�� (Available = 1)&#xD;
+[01:56:51.008] Client 5 \u001a UNLOCK&#xD;
+[01:56:51.247] Server \u001a START CreateOrder (transaction=True, error=True)&#xD;
+[01:56:51.247] Server \u001a LOCK&#xD;
+[01:56:51.247] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:51.252] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:51.252] Server \u001a Using Primary&#xD;
+[01:56:51.258] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:51.259] Server \u001a Operation 1 (CreateOrder #1) \u001a SUCCESS&#xD;
+[01:56:51.259] Server \u001a Operation 2 (UpdateStock) \u001a ERROR (�����⢥���� �訡��)&#xD;
+[01:56:51.260] Server \u001a ROLLBACK&#xD;
+[01:56:51.260] Server \u001a UNLOCK&#xD;
+[01:56:51.261] REPLICATION \u001a CHECK: Server \u001a GetState: Primary CHECK&#xD;
+[01:56:51.264] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:51.375] REPLICATION \u001a CHECK: Server \u001a CancelOrder: Primary CHECK&#xD;
+[01:56:51.379] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:51.519] Server \u001a START CreateOrder (transaction=True, error=False)&#xD;
+[01:56:51.519] Server \u001a LOCK&#xD;
+[01:56:51.519] REPLICATION \u001a CHECK: Server \u001a CreateOrder: Primary CHECK&#xD;
+[01:56:51.527] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:51.527] Server \u001a Using Primary&#xD;
+[01:56:51.538] Server \u001a BEGIN TRANSACTION&#xD;
+[01:56:51.542] Server \u001a ROLLBACK&#xD;
+[01:56:51.542] Server \u001a UNLOCK&#xD;
+[01:56:51.725] Client A \u001a START Reserve&#xD;
+[01:56:51.725] Client B \u001a START Reserve&#xD;
+[01:56:51.725] Client A \u001a LOCK&#xD;
+[01:56:51.725] REPLICATION \u001a CHECK: Client A \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:51.734] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:51.734] Client A \u001a Using Primary&#xD;
+[01:56:51.741] Client A \u001a CHECK - Available = 10&#xD;
+[01:56:52.071] Client A \u001a SUCCESS - New Available = 0 (Primary)&#xD;
+[01:56:52.072] REPLICATION \u001a START: Client A \u001a ReserveProduct&#xD;
+[01:56:52.121] REPLICATION \u001a REPLICATION: Snapshot Primary \u001a Replica �믮����&#xD;
+[01:56:52.121] REPLICATION \u001a SUCCESS: Primary = Replica&#xD;
+[01:56:52.121] Client A \u001a UNLOCK&#xD;
+[01:56:52.121] Client B \u001a LOCK&#xD;
+[01:56:52.121] REPLICATION \u001a CHECK: Client B \u001a ReserveProduct: Primary CHECK&#xD;
+[01:56:52.129] REPLICATION \u001a CHECK: Primary AVAILABLE - ����� � Primary&#xD;
+[01:56:52.129] Client B \u001a Using Primary&#xD;
+[01:56:52.138] Client B \u001a CHECK - Available = 0&#xD;
+[01:56:52.445] Client B \u001a FAIL - �������筮 ⮢�� (Available = 0)&#xD;
+[01:56:52.445] Client B \u001a UNLOCK&#xD;
+[xUnit.net 00:00:23.05]   Finished:    OnlineStore.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

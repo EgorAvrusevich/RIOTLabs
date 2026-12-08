@@ -1,0 +1,114 @@
+pipeline {
+    agent any
+
+    environment {
+        // Серверный проект (основной, контейнеризируемый и развертываемый в Kubernetes)
+        SERVER_PROJECT = 'OnlineStore.Server/OnlineStore.Server.csproj'
+        // Решение для восстановления/сборки всех проектов
+        SOLUTION = 'OnlineStore.sln'
+        // Тестовый проект
+        TEST_PROJECT = 'OnlineStore.Tests/OnlineStore.Tests.csproj'
+        // Имя Docker-образа сервера (совпадает с названием в ЛР №8 / ЛР №9)
+        IMAGE_NAME = 'riot-server'
+        // Имя Deployment в Kubernetes (ЛР №9)
+        DEPLOYMENT_NAME = 'riot-server'
+        // Имя контейнера внутри Deployment
+        CONTAINER_NAME = 'server'
+        // Тестовый клиентский проект (опционально, используется для проверки)
+        CLIENT_PROJECT = 'OnlineStore.Client/OnlineStore.Client.csproj'
+    }
+
+    stages {
+        // =====================================================================
+        // Этап 1: Checkout — получение исходного кода из Git
+        // =====================================================================
+        stage('Checkout') {
+            steps {
+                echo 'Этап Checkout: получение исходного кода из Git-репозитория'
+                checkout scm
+                echo "Ветка: ${env.BRANCH_NAME}"
+                echo "Commit: ${env.GIT_COMMIT}"
+            }
+        }
+
+        // =====================================================================
+        // Этап 2: Restore — восстановление зависимостей .NET
+        // =====================================================================
+        stage('Restore') {
+            steps {
+                echo 'Этап Restore: восстановление зависимостей .NET SDK'
+                bat 'dotnet restore %SOLUTION%'
+            }
+        }
+
+        // =====================================================================
+        // Этап 3: Build — сборка проекта
+        // =====================================================================
+        stage('Build') {
+            steps {
+                echo 'Этап Build: сборка решения в конфигурации Release'
+                bat 'dotnet build %SOLUTION% --configuration Release --no-restore'
+            }
+        }
+
+        // =====================================================================
+        // Этап 4: Test — запуск Unit-тестов (нагрузочные + интеграционные + Unit)
+        // =====================================================================
+        stage('Test') {
+            steps {
+                echo 'Этап Test: запуск автоматических тестов (Release)'
+                bat 'dotnet test %TEST_PROJECT% --configuration Release --logger "trx"'
+            }
+            post {
+                // Сохраняем TRX-отчёт как артефакт сборки, если он появился
+                always {
+                    archiveArtifacts artifacts: '**/TestResults/*.trx', allowEmptyArchive: true
+                }
+            }
+        }
+
+        // =====================================================================
+        // Этап 5: Package — создание Docker-образа (только после успешного тестирования)
+        // =====================================================================
+        stage('Package') {
+            steps {
+                echo "Этап Package: сборка Docker-образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
+                bat 'docker build -t %IMAGE_NAME%:%BUILD_NUMBER% -f OnlineStore.Server/Dockerfile .'
+                echo "Создан образ: ${env.IMAGE_NAME}:${env.BUILD_NUMBER}"
+            }
+        }
+
+        // =====================================================================
+        // Этап 6: Deploy — развертывание новой версии в Kubernetes
+        // =====================================================================
+        stage('Deploy') {
+            steps {
+                echo 'Этап Deploy: обновление образа в Kubernetes Deployment'
+                // Убедимся, что образ доступен локальному кластеру (Docker Desktop / Minikube)
+                bat 'kubectl set image deployment/%DEPLOYMENT_NAME% %CONTAINER_NAME%=%IMAGE_NAME%:%BUILD_NUMBER%'
+                // Дожидаемся завершения обновления Deployment
+                bat 'kubectl rollout status deployment/%DEPLOYMENT_NAME%'
+                echo "Развертывание образа ${env.IMAGE_NAME}:${env.BUILD_NUMBER} завершено"
+            }
+        }
+    }
+
+    // =========================================================================
+    // Постобработка: итоговый статус Pipeline
+    // =========================================================================
+    post {
+        success {
+            echo '=== Pipeline завершён успешно: все этапы (Checkout → Restore → Build → Test → Package → Deploy) пройдены ==='
+        }
+        failure {
+            echo '=== Pipeline завершён с ошибкой ==='
+            echo 'Смотрите Console Output и отчёты тестов (TestResults/*.trx) для диагностики'
+        }
+        unstable {
+            echo '=== Pipeline завершён с предупреждениями ==='
+        }
+        cleanup {
+            // Никаких секретных данных не удаляем — в репозитории их и не должно быть
+        }
+    }
+}
