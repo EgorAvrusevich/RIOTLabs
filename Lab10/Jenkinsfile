@@ -108,7 +108,7 @@ pipeline {
             echo '=== Pipeline завершён с предупреждениями ==='
         }
         cleanup {
-            // Никаких секретных данных не удаляем — в репозитории их и не должно быть
+            echo 'Pipeline cleanup: nothing to do (no secrets stored in repository)'
         }
     }
 }
